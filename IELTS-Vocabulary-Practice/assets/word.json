@@ -1,0 +1,2002 @@
+[
+    {
+        "Word":"Abolish",
+        "Meaning":"\u09ac\u09be\u09a4\u09bf\u09b2 \u0995\u09b0\u09be",
+        "Example":"The school abolished the old rule. \/ Governments should abolish outdated laws to improve efficiency."
+    },
+    {
+        "Word":"Abruptly",
+        "Meaning":"\u09b9\u09a0\u09be\u09ce",
+        "Example":"He left abruptly. \/ The company\u2019s profits declined abruptly due to poor management."
+    },
+    {
+        "Word":"Abundance",
+        "Meaning":"\u09aa\u09cd\u09b0\u09be\u099a\u09c1\u09b0\u09cd\u09af",
+        "Example":"The garden has an abundance of flowers. \/ The abundance of natural resources boosts economic growth."
+    },
+    {
+        "Word":"Accomplishment",
+        "Meaning":"\u09b8\u09ae\u09cd\u09aa\u09c2\u09b0\u09cd\u09a3 \u09b8\u09ae\u09cd\u09aa\u09be\u09a6\u09a8 \u0995\u09b0\u09be",
+        "Example":"Winning the prize was a great accomplishment. \/ Academic accomplishment is essential for career success."
+    },
+    {
+        "Word":"Accountability",
+        "Meaning":"\u09a6\u09be\u09df\u09bf\u09a4\u09cd\u09ac",
+        "Example":"Leaders must ensure accountability. \/ Transparency and accountability are key factors in good governance."
+    },
+    {
+        "Word":"Accounted for",
+        "Meaning":"\u0995\u09be\u09b0\u09a3 \u09a6\u09b0\u09cd\u09b6\u09be\u09a8\u09cb",
+        "Example":"The delay was accounted for by traffic. \/ The decline in sales can be accounted for by market competition."
+    },
+    {
+        "Word":"Acquisition",
+        "Meaning":"\u0985\u09b0\u09cd\u099c\u09a8",
+        "Example":"The company made a new acquisition. \/ Knowledge acquisition is vital for academic success."
+    },
+    {
+        "Word":"Advent",
+        "Meaning":"\u0986\u09ac\u09bf\u09b0\u09cd\u09ad\u09be\u09ac \/ \u0986\u0997\u09ae\u09a8",
+        "Example":"The advent of the internet changed the world. \/ The advent of modern technology has transformed communication."
+    },
+    {
+        "Word":"Afflict",
+        "Meaning":"\u0995\u09b7\u09cd\u099f \u09a6\u09c7\u0993\u09df\u09be",
+        "Example":"The disease afflicted many people. \/ Poverty continues to afflict developing nations."
+    },
+    {
+        "Word":"Affluent",
+        "Meaning":"\u09a7\u09a8\u09c0",
+        "Example":"He comes from an affluent family. \/ Affluent societies tend to have better access to education."
+    },
+    {
+        "Word":"Ailing",
+        "Meaning":"\u09a6\u09c1\u09b0\u09cd\u09ac\u09b2",
+        "Example":"The ailing man was hospitalized. \/ The ailing economy needs immediate reforms."
+    },
+    {
+        "Word":"Albeit",
+        "Meaning":"\u09af\u09a6\u09bf\u0993",
+        "Example":"He accepted the job, albeit reluctantly. \/ The plan was successful, albeit expensive."
+    },
+    {
+        "Word":"Alienation",
+        "Meaning":"\u0986\u09b2\u09be\u09a6\u09be \u0995\u09b0\u09be",
+        "Example":"Social media can cause alienation. \/ Cultural alienation may affect immigrants negatively."
+    },
+    {
+        "Word":"Allegation",
+        "Meaning":"\u0985\u09ad\u09bf\u09af\u09cb\u0997",
+        "Example":"He denied the allegation. \/ The company faced serious allegations of corruption."
+    },
+    {
+        "Word":"Alleviating",
+        "Meaning":"\u0995\u09ae\u09be\u09a8\u09cb",
+        "Example":"Medicine can alleviate pain. \/ Government policies should alleviate poverty."
+    },
+    {
+        "Word":"Ambiguous",
+        "Meaning":"\u098f\u0995\u09be\u09a7\u09bf\u0995 \u0985\u09b0\u09cd\u09a5 \u0986\u099b\u09c7 \u098f\u09ae\u09a8",
+        "Example":"His answer was ambiguous. \/ The statement was too ambiguous to draw a clear conclusion."
+    },
+    {
+        "Word":"Ambivalent",
+        "Meaning":"\u09aa\u09b0\u09b8\u09cd\u09aa\u09b0 \u09ac\u09bf\u09b0\u09cb\u09a7\u09c0",
+        "Example":"She felt ambivalent about the decision. \/ Many people are ambivalent about technological advancement."
+    },
+    {
+        "Word":"Amplified",
+        "Meaning":"\u09ac\u09be\u09dc\u09be\u09a8\u09cb",
+        "Example":"The speaker amplified his voice. \/ Media can amplify public opinion significantly."
+    },
+    {
+        "Word":"Ancestral",
+        "Meaning":"\u09aa\u09c8\u09a4\u09c3\u0995",
+        "Example":"This is our ancestral home. \/ Many people feel emotionally attached to their ancestral land."
+    },
+    {
+        "Word":"Apparently",
+        "Meaning":"\u0986\u09aa\u09be\u09a4\u09a4 \u09ae\u09a8\u09c7 \u09b9\u099a\u09cd\u099b\u09c7 \u098f\u09ae\u09a8",
+        "Example":"Apparently, he is busy. \/ Apparently, the policy will have long-term benefits."
+    },
+    {
+        "Word":"Apt",
+        "Meaning":"\u09a6\u0995\u09cd\u09b7",
+        "Example":"He is apt at solving math problems\/ Students who are apt at critical thinking tend to perform better academically."
+    },
+    {
+        "Word":"Arbitrary",
+        "Meaning":"\u0985\u09af\u09cc\u0995\u09cd\u09a4\u09bf\u0995",
+        "Example":"The decision seemed arbitrary.\/ Arbitrary rules can create confusion among employees."
+    },
+    {
+        "Word":"Arguably",
+        "Meaning":"\u09a4\u09b0\u09cd\u0995\u09b8\u09be\u09aa\u09c7\u0995\u09cd\u09b7",
+        "Example":"He is arguably the best player.\/ This is arguably one of the most effective solutions to urban congestion."
+    },
+    {
+        "Word":"Articulate",
+        "Meaning":"\u09b8\u09cd\u09aa\u09b7\u09cd\u099f \u0989\u099a\u09cd\u099a\u09be\u09b0\u09a3\u09c7 \u0995\u09a5\u09be \u09ac\u09b2\u09be",
+        "Example":"She can articulate her ideas clearly.\/ Being able to articulate opinions is crucial in academic discussions."
+    },
+    {
+        "Word":"Ascent",
+        "Meaning":"\u0989\u09aa\u09b0\u09c7 \u0993\u09a0\u09be",
+        "Example":"The ascent of the hill was difficult.\/ The rapid ascent of technology has transformed modern lifestyles."
+    },
+    {
+        "Word":"Ascertained",
+        "Meaning":"\u09a8\u09bf\u09b0\u09cd\u09a7\u09be\u09b0\u09bf\u09a4",
+        "Example":"The truth was ascertained later.\/ The results can only be ascertained after thorough analysis."
+    },
+    {
+        "Word":"Astonishing",
+        "Meaning":"\u09ac\u09bf\u09b8\u09cd\u09ae\u09df\u0995\u09b0",
+        "Example":"The result was astonishing.\/ The astonishing growth of the population raises serious concerns."
+    },
+    {
+        "Word":"At stake",
+        "Meaning":"\u09ac\u09bf\u09aa\u09a6\u09c7 \u09a5\u09be\u0995\u09be",
+        "Example":"His job is at stake.\/ Environmental sustainability is at stake due to industrial expansion."
+    },
+    {
+        "Word":"Attainment",
+        "Meaning":"\u09b8\u09be\u09ab\u09b2\u09cd\u09af",
+        "Example":"Education leads to attainment.\/ Academic attainment plays a vital role in career success."
+    },
+    {
+        "Word":"Attenuate",
+        "Meaning":"\u09b2\u09be\u0998\u09ac \u0995\u09b0\u09be",
+        "Example":"This medicine attenuates pain.\/ Policies should aim to attenuate the effects of poverty."
+    },
+    {
+        "Word":"Avidly",
+        "Meaning":"\u0986\u0997\u09cd\u09b0\u09b9\u09ad\u09b0\u09c7",
+        "Example":"She reads books avidly.\/ Many students avidly follow technological trends."
+    },
+    {
+        "Word":"Bound together",
+        "Meaning":"\u098f\u0995\u09b8\u0999\u09cd\u0997\u09c7 \u0986\u09ac\u09a6\u09cd\u09a7",
+        "Example":"The books are bound together.\/ Cultural values often bind communities together."
+    },
+    {
+        "Word":"Breakthrough",
+        "Meaning":"\u09b9\u09a0\u09be\u09ce \u09ac\u09bf\u09b0\u09be\u099f \u09b8\u09be\u09ab\u09b2\u09cd\u09af \u0985\u09b0\u09cd\u099c\u09a8",
+        "Example":"Scientists made a breakthrough.\/ This discovery represents a major breakthrough in medical science."
+    },
+    {
+        "Word":"Budding",
+        "Meaning":"\u0989\u09a6\u09c0\u09df\u09ae\u09be\u09a8",
+        "Example":"He is a budding artist.\/ Budding entrepreneurs require proper guidance to succeed."
+    },
+    {
+        "Word":"Bullying",
+        "Meaning":"\u09b2\u09be\u099e\u09cd\u099b\u09a8\u09be",
+        "Example":"Bullying is harmful.\/ Schools must address bullying to ensure a safe learning environment."
+    },
+    {
+        "Word":"Bygone",
+        "Meaning":"\u0985\u09a4\u09c0\u09a4",
+        "Example":"He remembers bygone days.\/ Many traditions from bygone eras still influence modern society."
+    },
+    {
+        "Word":"Calibrated",
+        "Meaning":"\u09b8\u0982\u09b6\u09cb\u09a7\u09a8 \u0995\u09b0\u09be",
+        "Example":"The machine was calibrated.\/ Policies should be carefully calibrated to meet economic demands."
+    },
+    {
+        "Word":"Capriciousness",
+        "Meaning":"\u0996\u09be\u09ae\u0996\u09c7\u09df\u09be\u09b2\u09bf\u09aa\u09a8\u09be",
+        "Example":"His capriciousness annoyed others.\/ The capriciousness of weather patterns affects agriculture."
+    },
+    {
+        "Word":"Ceased",
+        "Meaning":"\u09b8\u09cd\u09a5\u0997\u09bf\u09a4\/ \u09ac\u09a8\u09cd\u09a7",
+        "Example":"The rain ceased suddenly.\/ Production ceased due to financial constraints."
+    },
+    {
+        "Word":"Ceaselessly",
+        "Meaning":"\u09a8\u09bf\u09b0\u09a8\u09cd\u09a4\u09b0",
+        "Example":"The river flows ceaselessly.\/ Technology continues to evolve ceaselessly in modern times."
+    },
+    {
+        "Word":"Coincidental",
+        "Meaning":"\u0995\u09be\u0995\u09a4\u09b2\u09c0\u09df \u09ad\u09be\u09ac\u09c7 \u0998\u099f\u09be",
+        "Example":"Their meeting was coincidental.\/ The similarities between the two events are purely coincidental."
+    },
+    {
+        "Word":"Collated",
+        "Meaning":"\u0995\u09cd\u09b0\u09ae\u09be\u09a8\u09c1\u09b8\u09be\u09b0\u09c7 \u09b8\u09be\u099c\u09be\u09a8\u09cb",
+        "Example":"The data was collated.\/ The researcher collated information from multiple sources."
+    },
+    {
+        "Word":"Collateral",
+        "Meaning":"\u09aa\u09be\u09b6\u09be\u09aa\u09be\u09b6\u09bf",
+        "Example":"The damage was collateral.\/ War often results in collateral damage to civilians."
+    },
+    {
+        "Word":"Commencing",
+        "Meaning":"\u0985\u0997\u09cd\u09b0\u09b8\u09b0",
+        "Example":"The class is commencing.\/ The project is commencing next month."
+    },
+    {
+        "Word":"Compensate for",
+        "Meaning":"\u0995\u09cd\u09b7\u09a4\u09bf\u09aa\u09c2\u09b0\u09a3 \u0995\u09b0\u09be",
+        "Example":"He compensated for his loss.\/ Governments should compensate for economic inequality."
+    },
+    {
+        "Word":"Comprise",
+        "Meaning":"\u0997\u09a0\u09a8 \u0995\u09b0\u09be",
+        "Example":"The team comprises ten members.\/ The committee comprises experts from various fields."
+    },
+    {
+        "Word":"Confront",
+        "Meaning":"\u09ae\u09c1\u0996\u09cb\u09ae\u09c1\u0996\u09bf",
+        "Example":"He confronted the problem.\/ Governments must confront environmental challenges effectively."
+    },
+    {
+        "Word":"Congestion",
+        "Meaning":"\u09ad\u09bf\u09dc",
+        "Example":"The city has traffic congestion.\/ Urban congestion is a major issue in developing countries."
+    },
+    {
+        "Word":"Conjecture",
+        "Meaning":"\u0985\u09a8\u09c1\u09ae\u09be\u09a8",
+        "Example":"It is just a conjecture.\/ His theory is based on conjecture rather than evidence."
+    },
+    {
+        "Word":"Conserving",
+        "Meaning":"\u09b0\u0995\u09cd\u09b7\u09be \u0995\u09b0\u09be",
+        "Example":"We should conserve water.\/ Conserving natural resources is essential for sustainability."
+    },
+    {
+        "Word":"Conspicuous",
+        "Meaning":"\u09b8\u09c1\u09b8\u09cd\u09aa\u09b7\u09cd\u099f",
+        "Example":"His absence was conspicuous.\/ There is a conspicuous gap between rich and poor."
+    },
+    {
+        "Word":"Constrain",
+        "Meaning":"\u09ac\u09be\u09a7\u09cd\u09af \u0995\u09b0\u09be",
+        "Example":"Rules constrain freedom.\/ Financial issues constrain development projects."
+    },
+    {
+        "Word":"Contemporary",
+        "Meaning":"\u098f\u0995\u0987 \u09b8\u09ae\u09df\u09c7\u09b0",
+        "Example":"This is a contemporary issue.\/ Contemporary society faces numerous challenges."
+    },
+    {
+        "Word":"Contend",
+        "Meaning":"\u09a4\u09b0\u09cd\u0995\u09ac\u09bf\u09a4\u09b0\u09cd\u0995 \u0995\u09b0\u09be",
+        "Example":"They contend with difficulties.\/ Many people contend that education should be free."
+    },
+    {
+        "Word":"Contention",
+        "Meaning":"\u09a4\u09b0\u09cd\u0995",
+        "Example":"This is a point of contention.\/ There is ongoing contention about climate policies."
+    },
+    {
+        "Word":"Conversely",
+        "Meaning":"\u0989\u09b2\u09cd\u099f\u09cb\u09ad\u09be\u09ac\u09c7",
+        "Example":"He is rich; conversely, his brother is poor.\/ Urban areas are crowded; conversely, rural areas are less populated."
+    },
+    {
+        "Word":"Conviction",
+        "Meaning":"\u09b6\u09be\u09b8\u09cd\u09a4\u09bf \u09a6\u09c7\u09df\u09be",
+        "Example":"She spoke with conviction.\/ Strong conviction can influence public opinion."
+    },
+    {
+        "Word":"Convinced",
+        "Meaning":"\u09b8\u09a8\u09cd\u09a4\u09c1\u09b7\u09cd\u099f",
+        "Example":"I am convinced he is right.\/ Many experts are convinced that change is necessary."
+    },
+    {
+        "Word":"Cope with",
+        "Meaning":"\u09ae\u09be\u09a8\u09bf\u09df\u09c7 \u09a8\u09c7\u0993\u09df\u09be",
+        "Example":"She can cope with stress.\/ Students must learn to cope with academic pressure."
+    },
+    {
+        "Word":"Corporal punishment",
+        "Meaning":"\u09a6\u09c8\u09b9\u09bf\u0995 \u09b8\u09be\u099c\u09be",
+        "Example":"Corporal punishment is banned.\/ Corporal punishment should be prohibited in schools."
+    },
+    {
+        "Word":"Corresponded",
+        "Meaning":"\u09ae\u09bf\u09b2 \u0986\u099b\u09c7 \u098f\u09ae\u09a8",
+        "Example":"Their answers corresponded.\/ The results corresponded with earlier findings."
+    },
+    {
+        "Word":"Counterpart",
+        "Meaning":"\u09aa\u09cd\u09b0\u09a4\u09bf\u09aa\u0995\u09cd\u09b7",
+        "Example":"He met his counterpart.\/ Each country has its counterpart in global politics."
+    },
+    {
+        "Word":"Countryside",
+        "Meaning":"\u0997\u09cd\u09b0\u09be\u09ae\u09be\u099e\u09cd\u099a\u09b2",
+        "Example":"He lives in the countryside.\/ The countryside offers a peaceful lifestyle."
+    },
+    {
+        "Word":"Culminating",
+        "Meaning":"\u099a\u09c2\u09dc\u09be\u09a8\u09cd\u09a4 \u09ac\u09be \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u09b8\u09cd\u09a4\u09b0\u09c7 \u09aa\u09cc\u0981\u099b\u09be\u09a8\u09cb",
+        "Example":"The event culminated in success.\/ The project culminated in a major achievement."
+    },
+    {
+        "Word":"Cumulative",
+        "Meaning":"\u0986\u09b8\u09cd\u09a4\u09c7 \u0986\u09b8\u09cd\u09a4\u09c7 \u09ac\u09be\u09dc\u099b\u09c7",
+        "Example":"The effect is cumulative.\/ Cumulative stress can harm mental health."
+    },
+    {
+        "Word":"Curtailed",
+        "Meaning":"\u09b8\u0982\u0995\u09c1\u099a\u09bf\u09a4 \/ \u0995\u09be\u099f \u099b\u09be\u0981\u099f \u0995\u09b0\u09be",
+        "Example":"The program was curtailed.\/ Government spending has been curtailed significantly."
+    },
+    {
+        "Word":"Cutting edge",
+        "Meaning":"\u09b8\u09be\u09ae\u09cd\u09aa\u09cd\u09b0\u09a4\u09bf\u0995",
+        "Example":"This is cutting"
+    },
+    {
+        "Word":"Damage",
+        "Meaning":"\u0995\u09cd\u09b7\u09a4\u09bf",
+        "Example":"The storm caused damage.\/ Environmental damage is increasing rapidly."
+    },
+    {
+        "Word":"Decimated",
+        "Meaning":"\u09a7\u09cd\u09ac\u0982\u09b8 \u0995\u09b0\u09be",
+        "Example":"The village was decimated.\/ Wildlife populations have been decimated by deforestation."
+    },
+    {
+        "Word":"Decline",
+        "Meaning":"\u0995\u09ae\u09c7 \u09af\u09be\u0993\u09df\u09be",
+        "Example":"Sales declined.\/ There has been a decline in birth rates."
+    },
+    {
+        "Word":"Deduced",
+        "Meaning":"\u09af\u09c1\u0995\u09cd\u09a4\u09bf \u09a6\u09bf\u09df\u09c7 \u0989\u09aa\u09b8\u0982\u09b9\u09be\u09b0\u09c7 \u09aa\u09cc\u0981\u099b\u09be\u09a8\u09cb",
+        "Example":"He deduced the answer. \/ Conclusions were deduced from data."
+    },
+    {
+        "Word":"Delude",
+        "Meaning":"\u09ac\u09bf\u09ad\u09cd\u09b0\u09be\u09a8\u09cd\u09a4 \u0995\u09b0\u09be",
+        "Example":"Don\u2019t delude yourself. \/ People should not be deluded by false promises."
+    },
+    {
+        "Word":"Demolish",
+        "Meaning":"\u09a7\u09cd\u09ac\u0982\u09b8 \u0995\u09b0\u09be",
+        "Example":"They demolished the house. \/ Old buildings were demolished for development."
+    },
+    {
+        "Word":"Denigration",
+        "Meaning":"\u09ae\u09be\u09a8\u09b9\u09be\u09a8\u09bf",
+        "Example":"He faced denigration. \/ Public denigration affects reputation."
+    },
+    {
+        "Word":"Density",
+        "Meaning":"\u0998\u09a8\u09a4\u09cd\u09ac",
+        "Example":"Population density is high. \/ High density leads to urban problems."
+    },
+    {
+        "Word":"Depleted",
+        "Meaning":"\u0996\u09be\u09b2\u09bf \u0995\u09b0\u09be",
+        "Example":"Resources are depleted. \/ Natural resources are rapidly depleted."
+    },
+    {
+        "Word":"Deprived",
+        "Meaning":"\u09ac\u099e\u09cd\u099a\u09bf\u09a4",
+        "Example":"He is deprived of rights. \/ Many children are deprived of education."
+    },
+    {
+        "Word":"Derelict",
+        "Meaning":"\u09aa\u09b0\u09bf\u09a4\u09cd\u09af\u0995\u09cd\u09a4",
+        "Example":"The building is derelict. \/ Derelict areas need redevelopment."
+    },
+    {
+        "Word":"Derision",
+        "Meaning":"\u0989\u09aa\u09b9\u09be\u09b8",
+        "Example":"He laughed in derision. \/ Critics reacted with derision."
+    },
+    {
+        "Word":"Descended",
+        "Meaning":"\u09a8\u09bf\u099a\u09c7 \u09a8\u09be\u09ae\u09be",
+        "Example":"He descended the stairs. \/ Prices have descended sharply."
+    },
+    {
+        "Word":"Desolate",
+        "Meaning":"\u099c\u09a8\u09b6\u09c2\u09a8\u09cd\u09af",
+        "Example":"The place is desolate. \/ War left the city desolate."
+    },
+    {
+        "Word":"Despoiled",
+        "Meaning":"\u09b8\u09b0\u09cd\u09ac\u09b8\u09cd\u09ac\u09be\u09a8\u09cd\u09a4 \u0995\u09b0\u09be",
+        "Example":"The land was despoiled. \/ Nature has been despoiled by humans."
+    },
+    {
+        "Word":"Deteriorated",
+        "Meaning":"\u0995\u09cd\u09b0\u09ae\u09be\u09ac\u09a8\u09a4\u09bf \u0998\u099f\u09be",
+        "Example":"His health deteriorated. \/ Air quality has deteriorated."
+    },
+    {
+        "Word":"Deterred",
+        "Meaning":"\u09ad\u09df \u09a6\u09c7\u0996\u09bf\u09df\u09c7 \u09ac\u09be\u09a7\u09be \u09a6\u09c7\u09df\u09be",
+        "Example":"He was deterred. \/ Strict laws deter crime."
+    },
+    {
+        "Word":"Detrimental",
+        "Meaning":"\u0995\u09cd\u09b7\u09a4\u09bf\u0995\u09be\u09b0\u0995",
+        "Example":"Smoking is detrimental. \/ Pollution is detrimental to health."
+    },
+    {
+        "Word":"Devastated",
+        "Meaning":"\u09ac\u09bf\u09a7\u09cd\u09ac\u09b8\u09cd\u09a4",
+        "Example":"He was devastated. \/ The disaster devastated the region."
+    },
+    {
+        "Word":"Deviation from",
+        "Meaning":"\u0986\u09b2\u09be\u09a6\u09be \u09b9\u0993\u09df\u09be \/ \u099b\u09bf\u099f\u0995\u09c7 \u09aa\u09dc\u09be",
+        "Example":"He deviated from the plan. \/ Deviation from norms causes issues."
+    },
+    {
+        "Word":"Devious",
+        "Meaning":"\u0986\u0981\u0995\u09be\u09ac\u09be\u0981\u0995\u09be",
+        "Example":"He took a devious path. \/ Devious strategies harm trust."
+    },
+    {
+        "Word":"Devised",
+        "Meaning":"\u099a\u09bf\u09a8\u09cd\u09a4\u09bf\u09a4",
+        "Example":"He devised a plan. \/ Solutions must be carefully devised."
+    },
+    {
+        "Word":"Devoted",
+        "Meaning":"\u098f\u0995\u09a8\u09bf\u09b7\u09cd\u09a0",
+        "Example":"She is devoted. \/ Devoted workers improve productivity."
+    },
+    {
+        "Word":"Disastrous",
+        "Meaning":"\u09b8\u09b0\u09cd\u09ac\u09a8\u09be\u09b6\u09be",
+        "Example":"The result was disastrous. \/ Disastrous policies can harm economies."
+    },
+    {
+        "Word":"Discarded",
+        "Meaning":"\u0996\u09be\u09b0\u09bf\u099c \/ \u09ac\u09be\u09a4\u09bf\u09b2\u0995\u09c3\u09a4",
+        "Example":"The item was discarded. \/ Waste is often discarded improperly."
+    },
+    {
+        "Word":"Discard",
+        "Meaning":"\u09ac\u09be\u09a4\u09bf\u09b2 \u0995\u09b0\u09be",
+        "Example":"Discard old items. \/ Governments should discard outdated laws."
+    },
+    {
+        "Word":"Disclose",
+        "Meaning":"\u09aa\u09cd\u09b0\u0995\u09be\u09b6 \u0995\u09b0\u09be",
+        "Example":"He disclosed the truth. \/ Companies must disclose information."
+    },
+    {
+        "Word":"Discredited",
+        "Meaning":"\u09a8\u09bf\u09a8\u09cd\u09a6\u09bf\u09a4",
+        "Example":"He was discredited. \/ The theory was discredited."
+    },
+    {
+        "Word":"Discrepancy",
+        "Meaning":"\u0985\u09ae\u09bf\u09b2",
+        "Example":"There is a discrepancy. \/ Data discrepancy raises concerns."
+    },
+    {
+        "Word":"Dismantle",
+        "Meaning":"\u0985\u0982\u09b6 \u09ac\u09bf\u099a\u09cd\u099b\u09bf\u09a8\u09cd\u09a8 \u0995\u09b0\u09be",
+        "Example":"They dismantled the system. \/ Old systems should be dismantled."
+    },
+    {
+        "Word":"Dispute",
+        "Meaning":"\u09ac\u09bf\u09a4\u09b0\u09cd\u0995",
+        "Example":"They had a dispute. \/ The issue is under dispute."
+    },
+    {
+        "Word":"Disruptive",
+        "Meaning":"\u09a7\u09cd\u09ac\u0982\u09b8\u0995\u09be\u09b0\u09c0",
+        "Example":"He is disruptive. \/ Technology can be disruptive."
+    },
+    {
+        "Word":"Disseminated",
+        "Meaning":"\u09aa\u09cd\u09b0\u099a\u09be\u09b0\u09bf\u09a4",
+        "Example":"Information was disseminated. \/ Knowledge should be widely disseminated."
+    },
+    {
+        "Word":"Distinctive",
+        "Meaning":"\u0986\u09b2\u09be\u09a6\u09be \u0995\u09b0\u09be \u09af\u09be\u09df \u098f\u09ae\u09a8",
+        "Example":"This dress is distinctive.\/Cultural identity is reflected through distinctive traditions."
+    },
+    {
+        "Word":"Distinguish",
+        "Meaning":"\u09aa\u09be\u09b0\u09cd\u09a5\u0995\u09cd\u09af \u0995\u09b0\u09be",
+        "Example":"He can distinguish colors.\/It is important to distinguish between facts and opinions."
+    },
+    {
+        "Word":"Distraction",
+        "Meaning":"\u09ae\u09a8\u09cb\u09af\u09cb\u0997 \u09a8\u09b7\u09cd\u099f\u0995\u09be\u09b0\u09c0 \u0995\u09cb\u09a8 \u0995\u09bf\u099b\u09c1",
+        "Example":"Noise is a distraction.\/Social media is a major distraction for students."
+    },
+    {
+        "Word":"Divergent",
+        "Meaning":"\u09ac\u09bf\u09aa\u09a5\u0997\u09be\u09ae\u09c0",
+        "Example":"Their opinions are divergent.\/There are divergent views on climate change."
+    },
+    {
+        "Word":"Diverse",
+        "Meaning":"\u09ac\u09bf\u099a\u09bf\u09a4\u09cd\u09b0",
+        "Example":"The class is diverse.\/A diverse workforce enhances creativity."
+    },
+    {
+        "Word":"Dogged",
+        "Meaning":"\u099c\u09c7\u09a6\u09bf",
+        "Example":"He is dogged in his efforts.\/Dogged determination leads to success."
+    },
+    {
+        "Word":"Dominant",
+        "Meaning":"\u09aa\u09cd\u09b0\u09ad\u09be\u09ac\u09b6\u09be\u09b2\u09c0",
+        "Example":"He is the dominant player.\/Technology has become a dominant force in society."
+    },
+    {
+        "Word":"Drastically",
+        "Meaning":"\u09ae\u09be\u09b0\u09be\u09a4\u09cd\u09ae\u0995\u09ad\u09be\u09ac\u09c7",
+        "Example":"Prices changed drastically.\/The situation has drastically improved."
+    },
+    {
+        "Word":"Drought",
+        "Meaning":"\u0996\u09b0\u09be",
+        "Example":"The area suffers from drought.\/Drought affects agricultural productivity."
+    },
+    {
+        "Word":"Eliminated",
+        "Meaning":"\u09ac\u09be\u09a6 \u09a6\u09c7\u0993\u09df\u09be",
+        "Example":"The error was eliminated.\/Poverty should be eliminated through policies."
+    },
+    {
+        "Word":"Elusive",
+        "Meaning":"\u0985\u09a7\u09b0\u09be\/ \u09a7\u09b0\u09be \u09ac\u09be \u09aa\u09be\u0993\u09df\u09be \u0995\u09a0\u09bf\u09a8",
+        "Example":"Success is elusive.\/True happiness remains elusive for many."
+    },
+    {
+        "Word":"Embark on",
+        "Meaning":"\u09b6\u09c1\u09b0\u09c1 \u0995\u09b0\u09be",
+        "Example":"He embarked on a journey.\/Many students embark on higher education abroad."
+    },
+    {
+        "Word":"Embedded",
+        "Meaning":"\u098f\u0995\u09a4\u09cd\u09b0\u09bf\u09a4",
+        "Example":"The chip is embedded.\/Cultural values are deeply embedded in society."
+    },
+    {
+        "Word":"Embellish",
+        "Meaning":"\u09b8\u09be\u099c\u09be\u09a8\u09cb",
+        "Example":"She embellished the story.\/Writers often embellish facts to attract readers."
+    },
+    {
+        "Word":"Emerge",
+        "Meaning":"\u0989\u09a4\u09cd\u09a5\u09be\u09a8",
+        "Example":"Problems emerged suddenly.\/New challenges continue to emerge globally."
+    },
+    {
+        "Word":"Eminent",
+        "Meaning":"\u09ac\u09bf\u09b6\u09bf\u09b7\u09cd\u099f",
+        "Example":"He is an eminent doctor.\/Eminent scholars contribute to research."
+    },
+    {
+        "Word":"Emission",
+        "Meaning":"\u09a8\u09bf\u0983\u09b8\u09b0\u09a3",
+        "Example":"Cars produce emission.\/Carbon emission is a global concern."
+    },
+    {
+        "Word":"Emulate",
+        "Meaning":"\u09b8\u09ae\u0995\u0995\u09cd\u09b7 \/ \u099b\u09be\u09dc\u09bf\u09df\u09c7 \u09af\u09c7\u09a4\u09c7 \u099a\u09c7\u09b7\u09cd\u099f\u09be \u0995\u09b0\u09be",
+        "Example":"He emulates his father.\/Students often emulate successful individuals."
+    },
+    {
+        "Word":"Encompass",
+        "Meaning":"\u09aa\u09b0\u09bf\u09ac\u09c7\u09b7\u09cd\u099f\u09a8 \u0995\u09b0\u09be\/ \u0998\u09bf\u09b0\u09c7 \u09a5\u09be\u0995\u09be",
+        "Example":"The course encompasses many topics.\/Education should encompass practical skills."
+    },
+    {
+        "Word":"Encounter",
+        "Meaning":"\u09b8\u09ae\u09cd\u09ae\u09c1\u0996\u09c0\u09a8 \u09b9\u0993\u09df\u09be",
+        "Example":"I encountered a problem.\/Students may encounter difficulties abroad."
+    },
+    {
+        "Word":"Endangered",
+        "Meaning":"\u09ac\u09bf\u09aa\u09a8\u09cd\u09a8",
+        "Example":"Tigers are endangered. \/ Many species are endangered due to deforestation."
+    },
+    {
+        "Word":"Endure",
+        "Meaning":"\u09b8\u09b9\u09cd\u09af \u0995\u09b0\u09be",
+        "Example":"He endured pain. \/ People endure hardships for success."
+    },
+    {
+        "Word":"Enervation",
+        "Meaning":"\u09a6\u09c1\u09b0\u09cd\u09ac\u09b2\u09a4\u09be",
+        "Example":"He felt enervation. \/ Stress leads to mental enervation."
+    },
+    {
+        "Word":"Engender",
+        "Meaning":"\u0989\u09ce\u09aa\u09a8\u09cd\u09a8 \u0995\u09b0\u09be",
+        "Example":"This creates trust. \/ Policies should engender growth."
+    },
+    {
+        "Word":"Engrossing",
+        "Meaning":"\u099a\u09bf\u09a4\u09cd\u09a4\u09be\u0995\u09b0\u09cd\u09b7\u0995 \/ \u0995\u09cc\u09a4\u09c2\u09b9\u09b2 \u0989\u09a6\u09cd\u09a6\u09c0\u09aa\u0995",
+        "Example":"The book is engrossing. \/ Engrossing content attracts readers."
+    },
+    {
+        "Word":"Enigma",
+        "Meaning":"\u09ac\u09bf\u09ad\u09cd\u09b0\u09be\u09a8\u09cd\u09a4\u09bf\u0995\u09b0 \u09aa\u09cd\u09b0\u09b6\u09cd\u09a8\/\u09ac\u09cd\u09af\u0995\u09cd\u09a4\u09bf\/ \u099c\u09bf\u09a8\u09bf\u09b8\/ \u09aa\u09b0\u09bf\u09b8\u09cd\u09a5\u09bf\u09a4\u09bf",
+        "Example":"The case is an enigma. \/ The issue remains an enigma."
+    },
+    {
+        "Word":"Entrenched",
+        "Meaning":"\u0997\u09c7\u0981\u09a5\u09c7 \u09ac\u09b8\u09c7\u099b\u09c7",
+        "Example":"The habit is entrenched. \/ Inequality is deeply entrenched."
+    },
+    {
+        "Word":"Entwined with",
+        "Meaning":"\u09aa\u09be\u0995\u09be\u09a8\u09cb\/ \u09ac\u09be\u0981\u0995\u09be\u09a8\u09cb",
+        "Example":"Their lives are entwined. \/ Culture is entwined with identity."
+    },
+    {
+        "Word":"Equivalent",
+        "Meaning":"\u09b8\u09ae\u09a4\u09c1\u09b2\u09cd\u09af",
+        "Example":"This is equivalent. \/ Online degrees are equivalent to traditional ones."
+    },
+    {
+        "Word":"Eradication",
+        "Meaning":"\u0989\u099a\u09cd\u099b\u09c7\u09a6",
+        "Example":"Disease eradication is possible. \/ Poverty eradication is a global goal."
+    },
+    {
+        "Word":"Erosion",
+        "Meaning":"\u0995\u09cd\u09b7\u09df",
+        "Example":"Soil erosion occurs. \/ Cultural erosion is concerning."
+    },
+    {
+        "Word":"Escalating",
+        "Meaning":"\u09a7\u09be\u09aa\u09c7 \u09a7\u09be\u09aa\u09c7 \u09ac\u09c3\u09a6\u09cd\u09a7\u09bf \u09b9\u0993\u09df\u09be",
+        "Example":"Costs are escalating. \/ Violence is escalating rapidly."
+    },
+    {
+        "Word":"Estrangement",
+        "Meaning":"\u09ac\u09bf\u099a\u09cd\u099b\u09c7\u09a6",
+        "Example":"They faced estrangement. \/ Social media causes estrangement."
+    },
+    {
+        "Word":"Evaporate",
+        "Meaning":"\u09ac\u09be\u09b7\u09cd\u09aa\u09c7 \u09aa\u09b0\u09bf\u09a3\u09a4 \u0995\u09b0\u09be",
+        "Example":"Water evaporates. \/ Opportunities may evaporate quickly."
+    },
+    {
+        "Word":"Evoke",
+        "Meaning":"\u0986\u09b9\u09cd\u09ac\u09be\u09a8 \u0995\u09b0\u09be",
+        "Example":"Music evokes emotions. \/ Images evoke strong feelings."
+    },
+    {
+        "Word":"Evolved",
+        "Meaning":"\u09ac\u09bf\u0995\u09b6\u09bf\u09a4 \u09b9\u0993\u09df\u09be",
+        "Example":"Humans evolved. \/ Technology has evolved rapidly."
+    },
+    {
+        "Word":"Exacerbate",
+        "Meaning":"\u0989\u09a4\u09cd\u09a4\u09c7\u099c\u09bf\u09a4 \u0995\u09b0\u09be\/ \u0985\u09ac\u09b8\u09cd\u09a5\u09be \u0996\u09be\u09b0\u09be\u09aa\u09c7\u09b0 \u09a6\u09bf\u0995\u09c7 \u09af\u09be\u0993\u09df\u09be",
+        "Example":"Stress exacerbates illness. \/ Pollution exacerbates health issues."
+    },
+    {
+        "Word":"Exclusive",
+        "Meaning":"\u09b8\u09cd\u09ac\u09a4\u09a8\u09cd\u09a4\u09cd\u09b0 \/ \u09ac\u09bf\u09b6\u09c7\u09b7",
+        "Example":"This club is exclusive. \/ Exclusive rights limit access."
+    },
+    {
+        "Word":"Exert",
+        "Meaning":"\u09aa\u09cd\u09b0\u09df\u09cb\u0997 \u0995\u09b0\u09be",
+        "Example":"He exerted effort. \/ Governments must exert control."
+    },
+    {
+        "Word":"Expanded",
+        "Meaning":"\u09b8\u09ae\u09cd\u09aa\u09cd\u09b0\u09b8\u09be\u09b0\u09bf\u09a4",
+        "Example":"The company expanded. \/ Education systems have expanded."
+    },
+    {
+        "Word":"Explicit",
+        "Meaning":"\u09ac\u09bf\u09b8\u09cd\u09a4\u09be\u09b0\u09bf\u09a4\u09ad\u09be\u09ac\u09c7 \u09ac\u09cd\u09af\u09be\u0996\u09cd\u09af\u09be \u0995\u09b0\u09be",
+        "Example":"Instructions are explicit. \/ Rules should be explicit."
+    },
+    {
+        "Word":"Exploited",
+        "Meaning":"\u09b6\u09cb\u09b7\u09bf\u09a4",
+        "Example":"Workers were exploited. \/ Resources are often exploited."
+    },
+    {
+        "Word":"Exquisitely",
+        "Meaning":"\u0985\u09a4\u09cd\u09af\u09a8\u09cd\u09a4 \u09b8\u09c1\u09a8\u09cd\u09a6\u09b0\u09ad\u09be\u09ac\u09c7",
+        "Example":"She dressed exquisitely. \/ Designs are exquisitely crafted."
+    },
+    {
+        "Word":"Extract",
+        "Meaning":"\u09a8\u09bf\u09b0\u09cd\u09af\u09be\u09b8\/\u099f\u09c7\u09a8\u09c7 \u09ac\u09c7\u09b0 \u0995\u09b0\u09be",
+        "Example":"He extracted juice. \/ Data can be extracted easily."
+    },
+    {
+        "Word":"Facilitate",
+        "Meaning":"\u09b8\u09b9\u099c\u09ac\u09cb\u09a7\u09cd\u09af \u0995\u09b0\u09be",
+        "Example":"This helps learning. \/ Technology facilitates communication."
+    },
+    {
+        "Word":"Faded",
+        "Meaning":"\u09a7\u09c0\u09b0\u09c7 \u09a7\u09c0\u09b0\u09c7 \u09ac\u09bf\u09b2\u09c0\u09a8 \u09b9\u0993\u09df\u09be",
+        "Example":"The color faded. \/ Traditions have faded over time."
+    },
+    {
+        "Word":"Feasible",
+        "Meaning":"\u09ac\u09be\u09b8\u09cd\u09a4\u09ac\u09be\u09df\u09a8\u09af\u09cb\u0997\u09cd\u09af",
+        "Example":"The plan is feasible. \/ Solutions must be feasible."
+    },
+    {
+        "Word":"Feeble",
+        "Meaning":"\u09a6\u09c1\u09b0\u09cd\u09ac\u09b2",
+        "Example":"He is feeble. \/ A feeble economy struggles."
+    },
+    {
+        "Word":"Fierce",
+        "Meaning":"\u09b9\u09bf\u0982\u09b8\u09cd\u09b0",
+        "Example":"The fight was fierce. \/ Competition is fierce globally."
+    },
+    {
+        "Word":"Findings",
+        "Meaning":"\u09ab\u09b2\u09be\u09ab\u09b2",
+        "Example":"The findings are clear. \/ Research findings are important."
+    },
+    {
+        "Word":"Flourish",
+        "Meaning":"\u0989\u09a8\u09cd\u09a8\u09a4\u09bf \u0995\u09b0\u09be",
+        "Example":"Plants flourish here. \/ Businesses flourish in cities."
+    },
+    {
+        "Word":"Formulated",
+        "Meaning":"\u09af\u09a5\u09be\u09af\u09a5\u09ad\u09be\u09ac\u09c7 \u09aa\u09cd\u09b0\u0995\u09be\u09b6 \u0995\u09b0\u09be",
+        "Example":"The plan was formulated. \/ Policies are carefully formulated."
+    },
+    {
+        "Word":"Forthcoming",
+        "Meaning":"\u0986\u0997\u09be\u09ae\u09c0\u09a4\u09c7 \u0986\u09b8\u099b\u09c7 \u098f\u09ae\u09a8",
+        "Example":"The event is forthcoming. \/ Changes are forthcoming."
+    },
+    {
+        "Word":"Fortuitous",
+        "Meaning":"\u0986\u0995\u09b8\u09cd\u09ae\u09bf\u0995",
+        "Example":"It was fortuitous. \/ Fortuitous events bring success."
+    },
+    {
+        "Word":"Fragmentation",
+        "Meaning":"\u099f\u09c1\u0995\u09b0\u09be \u099f\u09c1\u0995\u09b0\u09be \u0995\u09b0\u09be",
+        "Example":"The glass broke. \/ Social fragmentation is rising."
+    },
+    {
+        "Word":"Fuelled",
+        "Meaning":"\u09aa\u09cd\u09b0\u09b8\u09be\u09b0 \/ \u09a6\u09cd\u09b0\u09c1\u09a4 \u0998\u099f\u09be\u09a8\u09cb\/ \u09ac\u09c7\u0997\u09ac\u09be\u09a8 \u0995\u09b0\u09be",
+        "Example":"Anger fuelled him. \/ Growth is fuelled by innovation."
+    },
+    {
+        "Word":"Generate",
+        "Meaning":"\u0989\u09ce\u09aa\u09a8\u09cd\u09a8 \u0995\u09b0\u09be\/ \u09a4\u09c8\u09b0\u09c0 \u0995\u09b0\u09be",
+        "Example":"This generates energy. \/ Jobs generate income."
+    },
+    {
+        "Word":"Grasp",
+        "Meaning":"\u0989\u09aa\u09b2\u09ac\u09cd\u09a7\u09bf",
+        "Example":"I grasp the idea. \/ Students must grasp concepts."
+    },
+    {
+        "Word":"Habitats",
+        "Meaning":"\u0986\u09ac\u09be\u09b8\u09ad\u09c2\u09ae\u09bf\/ \u09ac\u09be\u09b8\u09b8\u09cd\u09a5\u09be\u09a8",
+        "Example":"Animals need habitats. \/ Habitats are being destroyed."
+    },
+    {
+        "Word":"Halting",
+        "Meaning":"\u09b8\u09cd\u09a5\u0997\u09bf\u09a4\/ \u09a5\u09be\u09ae\u09bf\u09df\u09c7 \u09a6\u09c7\u09df\u09be",
+        "Example":"The car halted. \/ Progress is halting slowly."
+    },
+    {
+        "Word":"Hardship",
+        "Meaning":"\u0985\u09b8\u09cd\u09ac\u099a\u09cd\u099b\u09b2\u09a4\u09be \/ \u0995\u09b8\u09cd\u099f",
+        "Example":"He faced hardship. \/ Many endure hardship in poverty."
+    },
+    {
+        "Word":"Harness",
+        "Meaning":"\u09b8\u09be\u099c",
+        "Example":"Harness energy. \/ Countries harness resources."
+    },
+    {
+        "Word":"Havoc",
+        "Meaning":"\u09ac\u09cd\u09af\u09be\u09aa\u0995 \u09a7\u09cd\u09ac\u0982\u09b8",
+        "Example":"Storm caused havoc. \/ War wreaks havoc."
+    },
+    {
+        "Word":"Hindered",
+        "Meaning":"\u09ac\u09cd\u09af\u09be\u09b9\u09a4 \/ \u09ac\u09be\u09a7\u09be\u09aa\u09cd\u09b0\u09be\u09aa\u09cd\u09a4 \u09b9\u0993\u09df\u09be",
+        "Example":"He was hindered. \/ Growth is hindered by corruption."
+    },
+    {
+        "Word":"Illuminate",
+        "Meaning":"\u0986\u09b2\u09cb\u0995\u09bf\u09a4 \u0995\u09b0\u09be",
+        "Example":"Light illuminates. \/ Education illuminates minds."
+    },
+    {
+        "Word":"Immersed",
+        "Meaning":"\u0985\u09ac\u0997\u09be\u09b9\u09a8\/\u09a1\u09cb\u09ac\u09be\u09a8\u09cb",
+        "Example":"He is immersed. \/ Students are immersed in study."
+    },
+    {
+        "Word":"Impair",
+        "Meaning":"\u09a6\u09c1\u09b0\u09cd\u09ac\u09b2 \u0995\u09b0\u09be",
+        "Example":"Smoke impairs health. \/ Pollution impairs quality of life."
+    },
+    {
+        "Word":"Impenetrable",
+        "Meaning":"\u09aa\u09be\u09b0 \u0995\u09b0\u09be \u09af\u09be\u09df\u09a8\u09be \u098f\u09ae\u09a8",
+        "Example":"The wall is impenetrable. \/ The jungle is impenetrable."
+    },
+    {
+        "Word":"Implemented",
+        "Meaning":"\u09ac\u09be\u09b8\u09cd\u09a4\u09ac\u09be\u09df\u09bf\u09a4\/ \u09aa\u09cd\u09b0\u09df\u09cb\u0997\u0995\u09c3\u09a4",
+        "Example":"Rules were implemented. \/ Policies must be implemented."
+    },
+    {
+        "Word":"Implication",
+        "Meaning":"\u09a4\u09be\u09ce\u09aa\u09b0\u09cd\u09af \/ \u0987\u0999\u09cd\u0997\u09bf\u09a4 \u0995\u09b0\u09be",
+        "Example":"The implication is clear. \/ This has serious implications."
+    },
+    {
+        "Word":"Inconceivable",
+        "Meaning":"\u09a7\u09be\u09b0\u09a3\u09be\u09a4\u09c0\u09a4\/ \u0985\u09ad\u09be\u09ac\u09a8\u09c0\u09df",
+        "Example":"It is inconceivable. \/ Such acts are inconceivable."
+    },
+    {
+        "Word":"Incongruous",
+        "Meaning":"\u09ac\u09c7\u09ae\u09be\u09a8\u09be\u09a8",
+        "Example":"It looks incongruous. \/ The idea is incongruous."
+    },
+    {
+        "Word":"Inconsistent",
+        "Meaning":"\u09b8\u0999\u09cd\u0997\u09a4\u09bf\u09b9\u09c0\u09a8 \/ \u09ae\u09bf\u09b2 \u09a8\u09c7\u0987 \u098f\u09ae\u09a8",
+        "Example":"His story is inconsistent. \/ Data is inconsistent."
+    },
+    {
+        "Word":"Indigenous",
+        "Meaning":"\u09b8\u09cd\u09a5\u09be\u09a8\u09c0\u09df \/ \u09a6\u09c7\u09b6\u09c0\u09df",
+        "Example":"They are indigenous. \/ Indigenous cultures are valuable."
+    },
+    {
+        "Word":"Indiscriminate",
+        "Meaning":"\u09ac\u09c8\u09b7\u09ae\u09cd\u09af\u09b9\u09c0\u09a8",
+        "Example":"Killing is indiscriminate. \/ Indiscriminate use harms environment."
+    },
+    {
+        "Word":"Indispensable",
+        "Meaning":"\u0985\u09aa\u09b0\u09bf\u09b9\u09be\u09b0\u09cd\u09af \/ \u098f\u09dc\u09be\u09a8\u09cb \u09af\u09be\u09df\u09a8\u09be \u098f\u09ae\u09a8",
+        "Example":"Water is indispensable. \/ Education is indispensable."
+    },
+    {
+        "Word":"Inducing",
+        "Meaning":"\u09aa\u09cd\u09b0\u09ac\u09b0\u09cd\u09a4\u09bf\u09a4 \u0995\u09b0\u09be\/ \u09aa\u09cd\u09b0\u09b0\u09cb\u099a\u09a8\u09be \u09a6\u09c7\u09df\u09be",
+        "Example":"This induces sleep. \/ Policies induce growth."
+    },
+    {
+        "Word":"Inevitable",
+        "Meaning":"\u0985\u09a8\u09bf\u09ac\u09be\u09b0\u09cd\u09af \/ \u098f\u09dc\u09be\u09a8\u09cb \u09af\u09be\u09df\u09a8\u09be \u098f\u09ae\u09a8",
+        "Example":"Death is inevitable. \/ Change is inevitable."
+    },
+    {
+        "Word":"Inextricably",
+        "Meaning":"\u0993\u09a4\u09aa\u09cd\u09b0\u09cb\u09a4\u09ad\u09be\u09ac\u09c7",
+        "Example":"They are inextricably linked. \/ Economy and politics are inextricably connected."
+    },
+    {
+        "Word":"Infallible",
+        "Meaning":"\u0985\u09ac\u09cd\u09af\u09b0\u09cd\u09a5",
+        "Example":"No one is infallible. \/ Systems are not infallible."
+    },
+    {
+        "Word":"Ingenious",
+        "Meaning":"\u09aa\u09cd\u09b0\u09a4\u09bf\u09ad\u09be\u09b6\u09be\u09b2\u09c0",
+        "Example":"He is ingenious. \/ Ingenious ideas solve problems."
+    },
+    {
+        "Word":"Ingenuity",
+        "Meaning":"\u09b8\u09c3\u099c\u09a8\u09b6\u09c0\u09b2\u09a4\u09be \/ \u09b8\u09c3\u09b7\u09cd\u099f\u09bf\u09b6\u09c0\u09b2\u09a4\u09be",
+        "Example":"His ingenuity is great. \/ Innovation requires ingenuity."
+    },
+    {
+        "Word":"Inhabitants",
+        "Meaning":"\u0985\u09a7\u09bf\u09ac\u09be\u09b8\u09c0 \/ \u09ac\u09be\u09b8\u09bf\u09a8\u09cd\u09a6\u09be",
+        "Example":"People are inhabitants. \/ City inhabitants face issues."
+    },
+    {
+        "Word":"Inherently",
+        "Meaning":"\u09ae\u099c\u09cd\u099c\u09be\u0997\u09a4\u09ad\u09be\u09ac\u09c7 \/ \u09b8\u09cd\u09ac\u09ad\u09be\u09ac\u0997\u09a4\u09ad\u09be\u09ac\u09c7",
+        "Example":"He is inherently kind. \/ Humans are inherently social."
+    },
+    {
+        "Word":"Inhibit",
+        "Meaning":"\u09a6\u09ae\u09a8 \u0995\u09b0\u09be",
+        "Example":"Fear inhibits action. \/ Laws inhibit crime."
+    },
+    {
+        "Word":"Innate",
+        "Meaning":"\u09b8\u09b9\u099c\u09be\u09a4 \/ \u099c\u09a8\u09cd\u09ae\u0997\u09a4 \/ \u09aa\u09cd\u09b0\u0995\u09c3\u09a4\u09bf\u0997\u09a4",
+        "Example":"Talent is innate. \/ Some skills are innate."
+    },
+    {
+        "Word":"Inoffensive",
+        "Meaning":"\u0985\u09b9\u09bf\u0982\u09b8",
+        "Example":"His behavior is inoffensive. \/ The comment was inoffensive."
+    },
+    {
+        "Word":"Insignificant",
+        "Meaning":"\u09a4\u09c1\u099a\u09cd\u099b",
+        "Example":"The issue is insignificant. \/ Minor problems are insignificant."
+    },
+    {
+        "Word":"Integral",
+        "Meaning":"\u0985\u0996\u09a3\u09cd\u09a1 \/ \u0985\u09ac\u09bf\u099a\u09cd\u099b\u09c7\u09a6\u09cd\u09af",
+        "Example":"This is integral. \/ Education is integral to development."
+    },
+    {
+        "Word":"Integrated",
+        "Meaning":"\u098f\u0995\u09a4\u09cd\u09b0\u09bf\u09a4",
+        "Example":"The system is integrated. \/ Schools are integrated digitally."
+    },
+    {
+        "Word":"Intensely",
+        "Meaning":"\u09a4\u09c0\u09ac\u09cd\u09b0\u09ad\u09be\u09ac\u09c7",
+        "Example":"He worked intensely. \/ Competition is intensely high."
+    },
+    {
+        "Word":"Intensive",
+        "Meaning":"\u09a4\u09c0\u09ac\u09cd\u09b0",
+        "Example":"The course is intensive. \/ Intensive training improves skills."
+    },
+    {
+        "Word":"Interaction",
+        "Meaning":"\u09ae\u09a4 \u09ac\u09bf\u09a8\u09bf\u09ae\u09df \u0995\u09b0\u09be",
+        "Example":"We had interaction. \/ Social interaction is important."
+    },
+    {
+        "Word":"Interfere",
+        "Meaning":"\u09b9\u09b8\u09cd\u09a4\u0995\u09cd\u09b7\u09c7\u09aa \u0995\u09b0\u09be",
+        "Example":"Do not interfere. \/ Governments should not interfere excessively."
+    },
+    {
+        "Word":"Interminable",
+        "Meaning":"\u0985\u09a8\u09cd\u09a4\u09cd\u09af\u09b9\u09c0\u09a8\/ \u09af\u09be\u09b0 \u09b6\u09c7\u09b7 \u09a8\u09be\u0987",
+        "Example":"The wait was interminable. \/ The process seems interminable."
+    },
+    {
+        "Word":"Interrupted",
+        "Meaning":"\u09ac\u09be\u09a7\u09be\u09aa\u09cd\u09b0\u09be\u09aa\u09cd\u09a4 \/ \u09ac\u09be\u09a7\u09be\u0997\u09cd\u09b0\u09b8\u09cd\u09a4",
+        "Example":"He was interrupted. \/ Classes were interrupted."
+    },
+    {
+        "Word":"Intervention",
+        "Meaning":"\u09b9\u09b8\u09cd\u09a4\u0995\u09cd\u09b7\u09c7\u09aa \/ \u09ac\u09be\u09a7\u09be \u09a6\u09c7\u09df\u09be",
+        "Example":"Intervention is needed. \/ Government intervention is essential."
+    },
+    {
+        "Word":"Intrigue",
+        "Meaning":"\u099a\u0995\u09cd\u09b0\u09be\u09a8\u09cd\u09a4",
+        "Example":"The story intrigues me. \/ The issue intrigues researchers."
+    },
+    {
+        "Word":"Intrusion",
+        "Meaning":"\u0985\u09a8\u09a7\u09bf\u0995\u09be\u09b0\u09aa\u09cd\u09b0\u09ac\u09c7\u09b6",
+        "Example":"Privacy intrusion is wrong. \/ Digital intrusion is increasing."
+    },
+    {
+        "Word":"Inundation",
+        "Meaning":"\u09aa\u09cd\u09b2\u09be\u09ac\u09a8 \/ \u09ac\u09a8\u09cd\u09af\u09be",
+        "Example":"Flood caused inundation. \/ Cities face inundation during rains."
+    },
+    {
+        "Word":"Invective",
+        "Meaning":"\u0986\u0995\u09cd\u09b0\u09ae\u09a3\u09ae\u09c2\u09b2\u0995",
+        "Example":"He used invective language. \/ Political debates often involve invective remarks."
+    },
+    {
+        "Word":"Inveigle",
+        "Meaning":"\u09aa\u09cd\u09b0\u09b2\u09cb\u09ad\u09bf\u09a4 \u0995\u09b0\u09be \/ \u09aa\u09cd\u09b0\u09a4\u09be\u09b0\u09a3\u09be\u09b0 \u09b8\u09be\u09b9\u09be\u09af\u09cd\u09af\u09c7 \u0995\u09bf\u099b\u09c1 \u0995\u09b0\u09be\u09a8\u09cb",
+        "Example":"He inveigled her into signing. \/ Consumers are often inveigled by advertisements."
+    },
+    {
+        "Word":"Isolated",
+        "Meaning":"\u09ac\u09bf\u099a\u09cd\u099b\u09bf\u09a8\u09cd\u09a8\/ \u0986\u09b2\u09be\u09a6\u09be",
+        "Example":"He felt isolated. \/ Rural areas are often isolated from development."
+    },
+    {
+        "Word":"Jeopardizing",
+        "Meaning":"\u09ac\u09bf\u09aa\u09a8\u09cd\u09a8\/ \u0995\u09cd\u09b7\u09a4\u09bf \u0985\u09a5\u09ac\u09be \u09ac\u09cd\u09af\u09b0\u09cd\u09a5\u09a4\u09be\u09b0 \u09b8\u09ae\u09cd\u09ad\u09be\u09ac\u09a8\u09be",
+        "Example":"He is jeopardizing his career. \/ Pollution is jeopardizing public health."
+    },
+    {
+        "Word":"Labyrinth",
+        "Meaning":"\u0997\u09cb\u09b2\u0995\u09a7\u09be\u0981\u09a7\u09be",
+        "Example":"The maze is a labyrinth. \/ The legal system can be a labyrinth."
+    },
+    {
+        "Word":"Landmark",
+        "Meaning":"\u09ac\u09c8\u09b6\u09bf\u09b7\u09cd\u099f\u09cd\u09af",
+        "Example":"This is a landmark case. \/ The decision is a landmark in history."
+    },
+    {
+        "Word":"Legislation",
+        "Meaning":"\u0986\u0987\u09a8",
+        "Example":"New legislation was passed. \/ Strict legislation is needed to control crime."
+    },
+    {
+        "Word":"Legitimate",
+        "Meaning":"\u09ac\u09c8\u09a7",
+        "Example":"His claim is legitimate. \/ Citizens have legitimate rights."
+    },
+    {
+        "Word":"Lessen",
+        "Meaning":"\u09b9\u09cd\u09b0\u09be\u09b8 \u0995\u09b0\u09be \/ \u0995\u09ae\u09be\u09a8\u09cb",
+        "Example":"Exercise lessens stress. \/ Policies should lessen inequality."
+    },
+    {
+        "Word":"Lethargy",
+        "Meaning":"\u0986\u09b2\u09b8\u09cd\u09af",
+        "Example":"He felt lethargy. \/ Economic lethargy affects growth."
+    },
+    {
+        "Word":"Livestock",
+        "Meaning":"\u09aa\u09b6\u09c1\u09b8\u09ae\u09cd\u09aa\u09a4\u09cd\u09a4\u09bf\/\u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0\u09c7\u09b0 \u099c\u09a8\u09cd\u09af \u09b0\u09be\u0996\u09be \u0997\u09ac\u09be\u09a6\u09bf \u09aa\u09b6\u09c1",
+        "Example":"Farmers raise livestock. \/ Livestock plays a vital role in agriculture."
+    },
+    {
+        "Word":"Lumbering",
+        "Meaning":"\u0997\u09be\u099b \u0995\u09be\u099f\u09be\u09b0 \u0993 \u099a\u09c7\u09b0\u09be\u0987\u09df\u09c7\u09b0 \u0995\u09be\u099c",
+        "Example":"The machine moved lumbering. \/ The economy is lumbering slowly."
+    },
+    {
+        "Word":"Magnify",
+        "Meaning":"\u09ac\u09bf\u09ac\u09b0\u09cd\u09a7\u09bf\u09a4 \u0995\u09b0\u09be \/ \u09ac\u09dc \u0995\u09b0\u09be",
+        "Example":"The glass magnifies objects. \/ Media can magnify issues."
+    },
+    {
+        "Word":"Magnitude",
+        "Meaning":"\u09ac\u09bf\u09b6\u09be\u09b2\u09a4\u09be",
+        "Example":"The magnitude is huge. \/ The magnitude of the problem is alarming."
+    },
+    {
+        "Word":"Mammoth",
+        "Meaning":"\u0985\u09a4\u09bf\u0995\u09be\u09df \/ \u09ac\u09bf\u09b0\u09be\u099f",
+        "Example":"It is a mammoth task. \/ Building infrastructure is a mammoth challenge."
+    },
+    {
+        "Word":"Mastered",
+        "Meaning":"\u0986\u09df\u09a4\u09cd\u09a4",
+        "Example":"He mastered the skill. \/ Students must master basic concepts."
+    },
+    {
+        "Word":"Meager",
+        "Meaning":"\u09b8\u09be\u09ae\u09be\u09a8\u09cd\u09af\/\u0985\u09a8\u09c1\u09b0\u09cd\u09ac\u09b0",
+        "Example":"His income is meager. \/ Many live on meager earnings."
+    },
+    {
+        "Word":"Mediocre",
+        "Meaning":"\u09ae\u09be\u099d\u09be\u09b0\u09bf",
+        "Example":"His performance is mediocre. \/ Mediocre education limits opportunities."
+    },
+    {
+        "Word":"Menace",
+        "Meaning":"\u09ad\u09df \u09a6\u09c7\u0996\u09be\u09a8\u09cb",
+        "Example":"Pollution is a menace. \/ Crime is a growing menace in cities."
+    },
+    {
+        "Word":"Minuscule",
+        "Meaning":"\u0985\u09a4\u09bf\u0995\u09cd\u09b7\u09c1\u09a6\u09cd\u09b0",
+        "Example":"The amount is minuscule. \/ The chances are minuscule."
+    },
+    {
+        "Word":"Mitigate",
+        "Meaning":"\u09aa\u09cd\u09b0\u09b6\u09ae\u09bf\u09a4 \u0995\u09b0\u09be \/ \u0995\u09ae\u09be\u09a8\u09cb",
+        "Example":"Measures mitigate risk. \/ Governments should mitigate climate change effects."
+    },
+    {
+        "Word":"Mobility",
+        "Meaning":"\u0997\u09a4\u09bf\u09b6\u09c0\u09b2\u09a4\u09be",
+        "Example":"Mobility is important. \/ Social mobility improves quality of life."
+    },
+    {
+        "Word":"Modeled on",
+        "Meaning":"\u0985\u09a8\u09c1\u0995\u09b0\u09a3\u09c7",
+        "Example":"The design is modeled on nature. \/ Policies are modeled on successful countries."
+    },
+    {
+        "Word":"Mundane",
+        "Meaning":"\u099c\u09be\u0997\u09a4\u09bf\u0995\/\u09a8\u09bf\u09b7\u09cd\u09aa\u09cd\u09b0\u09be\u09a3",
+        "Example":"Daily tasks are mundane. \/ Many jobs involve mundane activities."
+    },
+    {
+        "Word":"Necessitated",
+        "Meaning":"\u0985\u09aa\u09b0\u09bf\u09b9\u09be\u09b0\u09cd\u09af \u0995\u09b0\u09be",
+        "Example":"Changes were necessitated. \/ Growth has necessitated reforms."
+    },
+    {
+        "Word":"Negotiated",
+        "Meaning":"\u0986\u09aa\u09b8\u09c7 \u09a0\u09bf\u0995 \u0995\u09b0\u09be",
+        "Example":"They negotiated terms. \/ Countries negotiated agreements."
+    },
+    {
+        "Word":"Nifty",
+        "Meaning":"\u099b\u09bf\u09ae\u099b\u09be\u09ae",
+        "Example":"It is a nifty idea. \/ Technology offers nifty solutions."
+    },
+    {
+        "Word":"Notoriety",
+        "Meaning":"\u0995\u09c1\u0996\u09cd\u09af\u09be\u09a4\u09bf",
+        "Example":"He gained notoriety. \/ The company gained notoriety for fraud."
+    },
+    {
+        "Word":"Nurtured",
+        "Meaning":"\u09b6\u09bf\u0995\u09cd\u09b7\u09be\u09a6\u09be\u09a8 \/ \u09aa\u09b0\u09bf\u099a\u09b0\u09cd\u09af\u09be \u0995\u09b0\u09be",
+        "Example":"Parents nurtured him. \/ Talent must be nurtured properly."
+    },
+    {
+        "Word":"Objectively",
+        "Meaning":"\u09ac\u09b8\u09cd\u09a4\u09c1\u0997\u09a4 \u09ad\u09be\u09ac\u09c7",
+        "Example":"Judge objectively. \/ Issues should be analyzed objectively."
+    },
+    {
+        "Word":"Obnoxious",
+        "Meaning":"\u0986\u09aa\u09a4\u09cd\u09a4\u09bf\u0995\u09b0\/ \u09a8\u09cb\u0982\u09b0\u09be",
+        "Example":"His behavior is obnoxious. \/ Obnoxious habits affect relationships."
+    },
+    {
+        "Word":"Obscurity",
+        "Meaning":"\u09a6\u09c1\u09b0\u09cd\u09ac\u09cb\u09a7\u09cd\u09af\u09a4\u09be",
+        "Example":"The idea is in obscurity. \/ Many artists remain in obscurity."
+    },
+    {
+        "Word":"Obstacle",
+        "Meaning":"\u09ac\u09be\u09a7\u09be",
+        "Example":"Poverty is an obstacle. \/ Lack of education is a major obstacle."
+    },
+    {
+        "Word":"Obstructed",
+        "Meaning":"\u09ac\u09be\u09a7\u09bf\u09a4",
+        "Example":"The road was obstructed. \/ Development is obstructed by corruption."
+    },
+    {
+        "Word":"Obtained",
+        "Meaning":"\u09aa\u09cd\u09b0\u09be\u09aa\u09cd\u09a4",
+        "Example":"He obtained results. \/ Data was obtained from surveys."
+    },
+    {
+        "Word":"Ongoing",
+        "Meaning":"\u09a8\u09bf\u09b0\u09a8\u09cd\u09a4\u09b0",
+        "Example":"The work is ongoing. \/ Research is ongoing worldwide."
+    },
+    {
+        "Word":"Opt out",
+        "Meaning":"\u0995\u09cb\u09a8 \u0995\u09bf\u099b\u09c1\u09a4\u09c7 \u0985\u0982\u09b6\u0997\u09cd\u09b0\u09b9\u09a3 \u09a8\u09be \u0995\u09b0\u09be\u09b0 \u09b8\u09bf\u09a6\u09cd\u09a7\u09be\u09a8\u09cd\u09a4 \u09a8\u09c7\u09df\u09be",
+        "Example":"He opted out. \/ Students can opt out of courses."
+    },
+    {
+        "Word":"Outbreak",
+        "Meaning":"\u09aa\u09cd\u09b0\u09be\u09a6\u09c1\u09b0\u09cd\u09ad\u09be\u09ac \/ \u099b\u09dc\u09bf\u09df\u09c7 \u09aa\u09dc\u09be",
+        "Example":"Disease outbreak occurred. \/ An outbreak can spread rapidly."
+    },
+    {
+        "Word":"Outcome",
+        "Meaning":"\u09ab\u09b2\u09be\u09ab\u09b2",
+        "Example":"The outcome is good. \/ The outcome depends on effort."
+    },
+    {
+        "Word":"Outdated",
+        "Meaning":"\u09ae\u09be\u09a8\u09cd\u09a7\u09be\u09a4\u09be \u0986\u09ae\u09b2\u09c7\u09b0",
+        "Example":"This phone is outdated. \/ Outdated systems hinder progress."
+    },
+    {
+        "Word":"Outlay",
+        "Meaning":"\u09ac\u09cd\u09af\u09af\u09bc \/ \u099f\u09be\u0995\u09be \u0996\u09b0\u099a \u0995\u09b0\u09be",
+        "Example":"The outlay is high. \/ Initial outlay is required for projects."
+    },
+    {
+        "Word":"Outperformed",
+        "Meaning":"\u099b\u09be\u09a1\u09bc\u09bf\u09af\u09bc\u09c7 \u09af\u09be\u0993\u09af\u09bc\u09be",
+        "Example":"He outperformed others. \/ Some students outperform peers."
+    },
+    {
+        "Word":"Outrageous",
+        "Meaning":"\u09ad\u09af\u09bc\u09be\u09a8\u0995\/ \u099c\u0998\u09a8\u09cd\u09af",
+        "Example":"The demand is outrageous. \/ Prices are outrageously high."
+    },
+    {
+        "Word":"Outright",
+        "Meaning":"\u09b8\u09b0\u09be\u09b8\u09b0\u09bf",
+        "Example":"He refused outright. \/ The proposal was rejected outright."
+    },
+    {
+        "Word":"Outstrip",
+        "Meaning":"\u099b\u09be\u09a1\u09bc\u09bf\u09af\u09bc\u09c7 \u09af\u09be\u0993\u09af\u09bc\u09be",
+        "Example":"Demand outstrips supply. \/ Population growth outstrips resources."
+    },
+    {
+        "Word":"Overlap",
+        "Meaning":"\u09b8\u09ae\u09be\u09aa\u09a4\u09bf\u09a4 \/ \u099b\u09be\u09a1\u09bc\u09bf\u09af\u09bc\u09c7 \u09af\u09be\u0993\u09af\u09bc\u09be",
+        "Example":"The times overlap. \/ Responsibilities often overlap."
+    },
+    {
+        "Word":"Overlay",
+        "Meaning":"\u0986\u09ac\u09b0\u09a3\/ \u0995\u09cb\u09a8\u09cb \u0995\u09bf\u099b\u09c1\u09b0 \u0989\u09aa\u09b0 \u09aa\u09cd\u09b0\u09b2\u09c7\u09aa \u09a6\u09c7\u0993\u09af\u09bc\u09be",
+        "Example":"The design has overlay. \/ Data is displayed as an overlay."
+    },
+    {
+        "Word":"Overlooked",
+        "Meaning":"\u0989\u09aa\u09c7\u0995\u09cd\u09b7\u09bf\u09a4 \/ \u0985\u09ac\u09b9\u09c7\u09b2\u09bf\u09a4",
+        "Example":"He was overlooked. \/ Important issues are often overlooked."
+    },
+    {
+        "Word":"Oversee",
+        "Meaning":"\u09a4\u09a4\u09cd\u09a4\u09cd\u09ac\u09be\u09ac\u09a7\u09be\u09a8 \u0995\u09b0\u09be",
+        "Example":"He oversees work. \/ Managers oversee operations."
+    },
+    {
+        "Word":"Overwhelmed",
+        "Meaning":"\u0995\u09cb\u09a8\u09cb \u0995\u09bf\u099b\u09c1 \u09a6\u09cd\u09ac\u09be\u09b0\u09be \u09aa\u09cd\u09b0\u099a\u09a8\u09cd\u09a1\u09ad\u09be\u09ac\u09c7 \u09aa\u09cd\u09b0\u09ad\u09be\u09ac\u09bf\u09a4 \u09b9\u0993\u09af\u09bc\u09be",
+        "Example":"He felt overwhelmed. \/ Students feel overwhelmed by pressure."
+    },
+    {
+        "Word":"Overwhelming",
+        "Meaning":"\u0985\u09a4\u09cd\u09af\u09a8\u09cd\u09a4 \u09b6\u0995\u09cd\u09a4\u09bf\u09b6\u09be\u09b2\u09c0 \/ \u0985\u09ad\u09bf\u09ad\u09c2\u09a4\u0995\u09be\u09b0\u09c0",
+        "Example":"Support was overwhelming. \/ Evidence is overwhelming."
+    },
+    {
+        "Word":"Painstaking",
+        "Meaning":"\u0995\u09b7\u09cd\u099f \u09b8\u09b9\u09cd\u09af \u0995\u09b0\u09a4\u09c7 \u09aa\u09be\u09b0\u09c7 \u098f\u09ae\u09a8 \/ \u0985\u09a4\u09cd\u09af\u09a8\u09cd\u09a4 \u09af\u09a4\u09cd\u09a8\u09b6\u09c0\u09b2",
+        "Example":"He made painstaking efforts. \/ Research requires painstaking work."
+    },
+    {
+        "Word":"Paramount",
+        "Meaning":"\u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a",
+        "Example":"Safety is paramount. \/ Education is of paramount importance."
+    },
+    {
+        "Word":"Pass down",
+        "Meaning":"\u0985\u09a4\u09bf\u0995\u09cd\u09b0\u09ae \u0995\u09b0\u09be \/ \u09ac\u0982\u09b6\u09aa\u09b0\u09ae\u09cd\u09aa\u09b0\u09be\u09af\u09bc \u0986\u09b8\u09be",
+        "Example":"Traditions pass down. \/ Culture is passed down generations."
+    },
+    {
+        "Word":"Paved",
+        "Meaning":"\u09ac\u09be\u0981\u09a7\u09be\u09a8\u09cb",
+        "Example":"The road is paved. \/ The way was paved for success."
+    },
+    {
+        "Word":"Perception",
+        "Meaning":"\u0989\u09aa\u09b2\u09ac\u09cd\u09a7\u09bf",
+        "Example":"His perception is clear. \/ Public perception matters."
+    },
+    {
+        "Word":"Perfect",
+        "Meaning":"\u09a8\u09bf\u0996\u09c1\u0981\u09a4",
+        "Example":"The plan is perfect. \/ No system is perfect."
+    },
+    {
+        "Word":"Perils",
+        "Meaning":"\u09ac\u09bf\u09aa\u09a6",
+        "Example":"He faced perils. \/ Life is full of perils."
+    },
+    {
+        "Word":"Perished",
+        "Meaning":"\u09ac\u09bf\u09a7\u09cd\u09ac\u09b8\u09cd\u09a4 \/ \u09ac\u09bf\u09a8\u09b7\u09cd\u099f",
+        "Example":"Many perished. \/ People perished in disaster."
+    },
+    {
+        "Word":"Perpetuate",
+        "Meaning":"\u099a\u09bf\u09b0\u09b8\u09cd\u09a5\u09be\u09af\u09bc\u09c0 \u0995\u09b0\u09be",
+        "Example":"This perpetuates problems. \/ Inequality is perpetuated by systems."
+    },
+    {
+        "Word":"Persistent",
+        "Meaning":"\u0985\u09a7\u09cd\u09af\u09ac\u09b8\u09be\u09af\u09bc\u09c0",
+        "Example":"He is persistent. \/ Persistent effort leads to success."
+    },
+    {
+        "Word":"Persuaded",
+        "Meaning":"\u09aa\u09cd\u09b0\u09b0\u09cb\u099a\u09bf\u09a4 \u0995\u09b0\u09be",
+        "Example":"He persuaded them. \/ People are persuaded by media."
+    },
+    {
+        "Word":"Pervasive",
+        "Meaning":"\u09aa\u09b0\u09bf\u09ac\u09cd\u09af\u09be\u09aa\u0995 \/ \u09b8\u09b0\u09cd\u09ac\u099c\u09a8\u09c0\u09a8",
+        "Example":"The smell is pervasive. \/ Technology is pervasive today."
+    },
+    {
+        "Word":"Phenomenon",
+        "Meaning":"\u0998\u099f\u09ae\u09be\u09a8 \u09ac\u09bf\u09b7\u09af\u09bc \/ \u0998\u099f\u09a8\u09be",
+        "Example":"It is a phenomenon. \/ Climate change is a global phenomenon."
+    },
+    {
+        "Word":"Pioneer",
+        "Meaning":"\u0985\u0997\u09cd\u09b0\u09a6\u09c2\u09a4 \/ \u0985\u0997\u09cd\u09b0\u0997\u09be\u09ae\u09c0 \/ \u09aa\u09a5\u09aa\u09cd\u09b0\u09a6\u09b0\u09cd\u09b6\u0995",
+        "Example":"He is a pioneer. \/ Scientists pioneer new ideas."
+    },
+    {
+        "Word":"Plausible",
+        "Meaning":"\u09ac\u09bf\u09b6\u09cd\u09ac\u09be\u09b8\u09af\u09cb\u0997\u09cd\u09af",
+        "Example":"The idea is plausible. \/ A plausible solution is needed."
+    },
+    {
+        "Word":"Plunging",
+        "Meaning":"\u09a8\u09bf\u09ae\u099c\u09cd\u099c\u09bf\u09a4 \u09b9\u0993\u09af\u09bc\u09be \/ \u09aa\u09a1\u09bc\u09c7 \u09af\u09be\u0993\u09af\u09bc\u09be",
+        "Example":"Prices are plunging. \/ Markets are plunging rapidly."
+    },
+    {
+        "Word":"Pointless",
+        "Meaning":"\u0985\u09b0\u09cd\u09a5\u09b9\u09c0\u09a8",
+        "Example":"It is pointless. \/ Arguing is pointless sometimes."
+    },
+    {
+        "Word":"Polemic",
+        "Meaning":"\u09ac\u09bf\u09a4\u09b0\u09cd\u0995\u09a4\u09be\u09ae\u09c2\u09b2\u0995 \/ \u09b6\u09a4\u09cd\u09b0\u09c1\u09a4\u09be \/ \u09ac\u09bf\u09b0\u09cb\u09a7\u09bf\u09a4\u09be\u09ae\u09c2\u09b2\u0995",
+        "Example":"He wrote a polemic. \/ The article is highly polemic."
+    },
+    {
+        "Word":"Potent",
+        "Meaning":"\u0995\u09cd\u09b7\u09ae\u09a4\u09be\u09b6\u09be\u09b2\u09c0",
+        "Example":"The drug is potent. \/ Policies must be potent."
+    },
+    {
+        "Word":"Precarious",
+        "Meaning":"\u09a8\u09bf\u09b0\u09be\u09aa\u09a4\u09cd\u09a4\u09be\u09b9\u09c0\u09a8",
+        "Example":"His job is precarious. \/ Many live in precarious conditions."
+    },
+    {
+        "Word":"Precautions",
+        "Meaning":"\u09aa\u09c2\u09b0\u09cd\u09ac\u09c7\u0987 \u0985\u09ac\u09b2\u09ae\u09cd\u09ac\u09bf\u09a4 \u09b8\u09be\u09ac\u09a7\u09be\u09a8\u09a4\u09be",
+        "Example":"Take precautions. \/ Precautions prevent accidents."
+    },
+    {
+        "Word":"Precious",
+        "Meaning":"\u09ac\u09b9\u09c1\u09ae\u09c2\u09b2\u09cd\u09af \/ \u0985\u09ae\u09c2\u09b2\u09cd\u09af",
+        "Example":"Time is precious. \/ Water is a precious resource."
+    },
+    {
+        "Word":"Precision",
+        "Meaning":"\u09b6\u09ac\u09cd\u09a6\u09ac\u09be\u09b9\u09c1\u09b2\u09cd\u09af\u09b9\u09c0\u09a8\u09a4\u09be \/ \u09a8\u09bf\u09b0\u09cd\u09ad\u09c1\u09b2\u09a4\u09be",
+        "Example":"Work with precision. \/ Science requires precision."
+    },
+    {
+        "Word":"Prestigious",
+        "Meaning":"\u09ae\u09b0\u09cd\u09af\u09be\u09a6\u09be\u09aa\u09c2\u09b0\u09cd\u09a3",
+        "Example":"It is prestigious. \/ He studied at a prestigious university."
+    },
+    {
+        "Word":"Presumably",
+        "Meaning":"\u09b8\u09ae\u09cd\u09ad\u09ac\u09a4",
+        "Example":"He is presumably busy. \/ Presumably, the plan will work."
+    },
+    {
+        "Word":"Prevalence",
+        "Meaning":"\u09aa\u09cd\u09b0\u09be\u09a6\u09c1\u09b0\u09cd\u09ad\u09be\u09ac \/ \u09ac\u09bf\u09b8\u09cd\u09a4\u09be\u09b0",
+        "Example":"Disease prevalence is high. \/ The prevalence of crime is rising."
+    },
+    {
+        "Word":"Pristine",
+        "Meaning":"\u0986\u09a6\u09bf\u09ae \/ \u0996\u09be\u0981\u099f\u09bf",
+        "Example":"The area is pristine. \/ Pristine environments must be protected."
+    },
+    {
+        "Word":"Privileged",
+        "Meaning":"\u09ac\u09bf\u09b6\u09c7\u09b7 \u09b8\u09c1\u09ac\u09bf\u09a7\u09be \u09ac\u09be \u0985\u09a7\u09bf\u0995\u09be\u09b0\u09aa\u09cd\u09b0\u09be\u09aa\u09cd\u09a4",
+        "Example":"He is privileged. \/ Privileged people have advantages."
+    },
+    {
+        "Word":"Prodigious",
+        "Meaning":"\u09ac\u09bf\u09b8\u09cd\u09ae\u09af\u09bc\u0995\u09b0 \/ \u0985\u09aa\u09c2\u09b0\u09cd\u09ac",
+        "Example":"He has prodigious talent. \/ Prodigious growth is observed."
+    },
+    {
+        "Word":"Proliferate",
+        "Meaning":"\u09aa\u09cd\u09b0\u099a\u09c1\u09b0 \u09b8\u0982\u0996\u09cd\u09af\u09be\u09af\u09bc \u09a8\u09bf\u099c\u09c7\u09b0 \u09ac\u0982\u09b6\u09ac\u09c3\u09a6\u09cd\u09a7\u09bf \u0995\u09b0\u09be",
+        "Example":"Ideas proliferate. \/ Businesses proliferate in cities."
+    },
+    {
+        "Word":"Prolong",
+        "Meaning":"\u09b8\u09ae\u09cd\u09aa\u09cd\u09b0\u09b8\u09be\u09b0\u09a3 \u0995\u09b0\u09be \/ \u09ac\u09be\u09a1\u09bc\u09be\u09a8\u09cb",
+        "Example":"Do not prolong it. \/ Delays prolong problems."
+    },
+    {
+        "Word":"Prompted",
+        "Meaning":"\u09aa\u09cd\u09b0\u09b0\u09cb\u099a\u09bf\u09a4 \u0995\u09b0\u09be",
+        "Example":"He was prompted. \/ The issue prompted action."
+    },
+    {
+        "Word":"Propagate",
+        "Meaning":"\u09ac\u09bf\u09b8\u09cd\u09a4\u09be\u09b0 \u0995\u09b0\u09be",
+        "Example":"Plants propagate. \/ Ideas propagate quickly."
+    },
+    {
+        "Word":"Proponent",
+        "Meaning":"\u09aa\u09cd\u09b0\u09ac\u0995\u09cd\u09a4\u09be \/ \u09b8\u09ae\u09b0\u09cd\u09a5\u0995",
+        "Example":"He is a proponent. \/ She is a proponent of education reform."
+    },
+    {
+        "Word":"Propound",
+        "Meaning":"\u09aa\u09cd\u09b0\u09b8\u09cd\u09a4\u09be\u09ac \u0995\u09b0\u09be",
+        "Example":"He propounded theory. \/ Scientists propound theories."
+    },
+    {
+        "Word":"Pursue",
+        "Meaning":"\u0985\u09a8\u09cd\u09ac\u09c7\u09b7\u09a3 \u0995\u09b0\u09be \/ \u0996\u09cb\u0981\u099c\u09be",
+        "Example":"He pursued career. \/ Students pursue higher education."
+    },
+    {
+        "Word":"Radical",
+        "Meaning":"\u09ad\u09bf\u09a4\u09cd\u09a4\u09bf\u0997\u09a4 \/ \u09ae\u09cc\u09b2\u09bf\u0995",
+        "Example":"It is a radical idea. \/ Radical changes are needed."
+    },
+    {
+        "Word":"Ravage",
+        "Meaning":"\u09ac\u09bf\u09a7\u09cd\u09ac\u09b8\u09cd\u09a4 \u0995\u09b0\u09be",
+        "Example":"War ravaged city. \/ Floods ravage areas."
+    },
+    {
+        "Word":"Recalled",
+        "Meaning":"\u09b8\u09cd\u09ae\u09b0\u09a3 \u0995\u09b0\u09be",
+        "Example":"He recalled memory. \/ The event was recalled vividly."
+    },
+    {
+        "Word":"Recede",
+        "Meaning":"\u09a6\u09c2\u09b0\u09c7 \u09b8\u09b0\u09c7 \u09af\u09be\u0993\u09af\u09bc\u09be \/ \u09aa\u09bf\u099b\u09bf\u09af\u09bc\u09c7 \u09af\u09be\u0993\u09af\u09bc\u09be",
+        "Example":"Water receded. \/ Fear recedes over time."
+    },
+    {
+        "Word":"Reckless",
+        "Meaning":"\u09ac\u09c7\u09aa\u09b0\u09cb\u09af\u09bc\u09be",
+        "Example":"He is reckless. \/ Reckless driving causes accidents."
+    },
+    {
+        "Word":"Reenactment",
+        "Meaning":"\u09aa\u09c1\u09a8\u09b0\u09be\u09ac\u09c3\u09a4\u09cd\u09a4\u09bf",
+        "Example":"It is reenactment. \/ Historical reenactment educates people."
+    },
+    {
+        "Word":"Regardless",
+        "Meaning":"\u09a4\u09a5\u09be\u09aa\u09bf \/ \u0995\u09cb\u09a8\u09cb \u0995\u09bf\u099b\u09c1 \u09a6\u09cd\u09ac\u09be\u09b0\u09be \u09aa\u09cd\u09b0\u09ad\u09be\u09ac\u09bf\u09a4 \u09a8\u09be \u09b9\u0993\u09af\u09bc\u09be",
+        "Example":"He went regardless. \/ Regardless of issues, progress continues."
+    },
+    {
+        "Word":"Regrettable",
+        "Meaning":"\u0985\u09a8\u09c1\u09b6\u09cb\u099a\u09a8\u09c0\u09af\u09bc",
+        "Example":"It is regrettable. \/ The decision was regrettable."
+    },
+    {
+        "Word":"Regulate",
+        "Meaning":"\u09a8\u09bf\u09af\u09bc\u09a8\u09cd\u09a4\u09cd\u09b0\u09a3\u09c7 \u09b0\u09be\u0996\u09be",
+        "Example":"Laws regulate behavior. \/ Governments regulate markets."
+    },
+    {
+        "Word":"Reinforce",
+        "Meaning":"\u09b6\u0995\u09cd\u09a4\u09bf\u09b6\u09be\u09b2\u09c0 \u0995\u09b0\u09be",
+        "Example":"This reinforces idea. \/ Policies reinforce development."
+    },
+    {
+        "Word":"Reiterated",
+        "Meaning":"\u09aa\u09c1\u09a8\u09b0\u09be\u09ac\u09c3\u09a4\u09cd\u09a4\u09bf",
+        "Example":"He reiterated point. \/ The idea was reiterated."
+    },
+    {
+        "Word":"Relatively",
+        "Meaning":"\u0986\u09aa\u09c7\u0995\u09cd\u09b7\u09bf\u0995\u09ad\u09be\u09ac\u09c7 \/ \u09a4\u09c1\u09b2\u09a8\u09be\u09ae\u09c2\u09b2\u0995\u09ad\u09be\u09ac\u09c7",
+        "Example":"It is relatively easy. \/ Prices are relatively stable."
+    },
+    {
+        "Word":"Relentless",
+        "Meaning":"\u0985\u09ac\u09bf\u09b0\u09be\u09ae \/ \u0985\u0995\u09cd\u09b2\u09be\u09a8\u09cd\u09a4",
+        "Example":"He is relentless. \/ Competition is relentless."
+    },
+    {
+        "Word":"Reliance on",
+        "Meaning":"\u09a8\u09bf\u09b0\u09cd\u09ad\u09b0\u09b6\u09c0\u09b2\u09a4\u09be",
+        "Example":"He has reliance on others. \/ Excessive reliance on technology can be harmful."
+    },
+    {
+        "Word":"Relics",
+        "Meaning":"\u09a7\u09cd\u09ac\u0982\u09b8\u09be\u09ac\u09b6\u09c7\u09b7",
+        "Example":"These are ancient relics. \/ Historical relics attract tourists."
+    },
+    {
+        "Word":"Reluctant",
+        "Meaning":"\u0985\u09a8\u09bf\u099a\u09cd\u099b\u09c1\u0995",
+        "Example":"He is reluctant to go. \/ Many are reluctant to change habits."
+    },
+    {
+        "Word":"Remote",
+        "Meaning":"\u09a6\u09c2\u09b0\u09ac\u09b0\u09cd\u09a4\u09c0",
+        "Example":"The village is remote. \/ Remote areas lack facilities."
+    },
+    {
+        "Word":"Renewable",
+        "Meaning":"\u09a8\u09ac\u09be\u09af\u09bc\u09a8\u09af\u09cb\u0997\u09cd\u09af",
+        "Example":"Solar energy is renewable. \/ Renewable energy is essential for sustainability."
+    },
+    {
+        "Word":"Repel",
+        "Meaning":"\u09aa\u09cd\u09b0\u09a4\u09bf\u09b0\u09cb\u09a7 \u0995\u09b0\u09be\/ \u09a4\u09be\u09a1\u09bc\u09bf\u09af\u09bc\u09c7 \u09a6\u09c7\u0993\u09af\u09bc\u09be",
+        "Example":"The magnet repels iron. \/ Strong policies repel crime."
+    },
+    {
+        "Word":"Replenished",
+        "Meaning":"\u0998\u09be\u099f\u09a4\u09bf \u09aa\u09c1\u09a8\u09b0\u09be\u09af\u09bc \u09aa\u09c2\u09b0\u09a3 \/ \u09aa\u09b0\u09bf\u09aa\u09c2\u09b0\u09cd\u09a3\u09ad\u09be\u09ac\u09c7 \u09ad\u09b0\u09c7 \u09ab\u09c7\u09b2\u09be",
+        "Example":"Water was replenished. \/ Resources must be replenished regularly."
+    },
+    {
+        "Word":"Replicating",
+        "Meaning":"\u09aa\u09cd\u09b0\u09a4\u09bf\u09b2\u09bf\u09aa\u09bf \u0995\u09b0\u09be \/ \u09a8\u0995\u09b2 \u0995\u09b0\u09be",
+        "Example":"He is replicating results. \/ Experiments are replicating findings."
+    },
+    {
+        "Word":"Repositories",
+        "Meaning":"\u0997\u09c1\u09a6\u09be\u09ae",
+        "Example":"Data is in repositories. \/ Libraries serve as knowledge repositories."
+    },
+    {
+        "Word":"Resembled",
+        "Meaning":"\u09b8\u09a6\u09c3\u09b6 \u09b9\u0993\u09af\u09bc\u09be",
+        "Example":"He resembled his father. \/ The structure resembled ancient designs."
+    },
+    {
+        "Word":"Resilience",
+        "Meaning":"\u09b8\u09cd\u09a5\u09bf\u09a4\u09bf\u09b8\u09cd\u09a5\u09be\u09aa\u0995\u09a4\u09be \/ \u09b8\u09b9\u09a8\u09b6\u09c0\u09b2\u09a4\u09be",
+        "Example":"She showed resilience. \/ Resilience helps overcome challenges."
+    },
+    {
+        "Word":"Resistance",
+        "Meaning":"\u09aa\u09cd\u09b0\u09a4\u09bf\u09b0\u09cb\u09a7 \u0995\u09b0\u09be\u09b0 \u0995\u09cd\u09b7\u09ae\u09a4\u09be",
+        "Example":"He showed resistance. \/ There is resistance to change."
+    },
+    {
+        "Word":"Resort to",
+        "Meaning":"\u0985\u09ac\u09b2\u09ae\u09cd\u09ac\u09a8 \u0995\u09b0\u09be",
+        "Example":"He resorted to help. \/ People resort to crime in poverty."
+    },
+    {
+        "Word":"Restriction",
+        "Meaning":"\u09b8\u09c0\u09ae\u09be\u09ac\u09a6\u09cd\u09a7\u09a4\u09be \/ \u09ac\u09be\u09a7\u09be",
+        "Example":"There is restriction. \/ Travel restrictions affect tourism."
+    },
+    {
+        "Word":"Revamped",
+        "Meaning":"\u09aa\u09c1\u09a8\u09b0\u09cd\u0997\u09a0\u09bf\u09a4",
+        "Example":"The system was revamped. \/ The policy was revamped recently."
+    },
+    {
+        "Word":"Revealed",
+        "Meaning":"\u09aa\u09cd\u09b0\u0995\u09be\u09b6\u09bf\u09a4",
+        "Example":"The truth was revealed. \/ Data revealed new trends."
+    },
+    {
+        "Word":"Reverted",
+        "Meaning":"\u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09ac\u09b0\u09cd\u09a4\u09bf\u09a4 \/ \u09aa\u09c2\u09b0\u09cd\u09ac\u09c7\u09b0 \u0985\u09ac\u09b8\u09cd\u09a5\u09be\u09af\u09bc \u09ab\u09bf\u09b0\u09c7 \u09af\u09be\u0993\u09af\u09bc\u09be",
+        "Example":"He reverted back. \/ The system reverted to old methods."
+    },
+    {
+        "Word":"Revitalize",
+        "Meaning":"\u09aa\u09c1\u09a8\u09b0\u09c1\u099c\u09cd\u099c\u09c0\u09ac\u09bf\u09a4 \u0995\u09b0\u09be \/ \u09a8\u09a4\u09c1\u09a8 \u099c\u09c0\u09ac\u09a8 \u09a6\u09c7\u0993\u09af\u09bc\u09be",
+        "Example":"This revitalizes energy. \/ Policies can revitalize the economy."
+    },
+    {
+        "Word":"Ridicule",
+        "Meaning":"\u0989\u09aa\u09b9\u09be\u09b8 \u0995\u09b0\u09be",
+        "Example":"He faced ridicule. \/ Public figures often face ridicule."
+    },
+    {
+        "Word":"Rigorous",
+        "Meaning":"\u0995\u09a0\u09cb\u09b0",
+        "Example":"The test is rigorous. \/ Rigorous training improves performance."
+    },
+    {
+        "Word":"Robust",
+        "Meaning":"\u09ac\u09b2\u09bf\u09b7\u09cd\u09a0 \/ \u09b6\u0995\u09cd\u09a4\u09bf\u09b6\u09be\u09b2\u09c0",
+        "Example":"He is robust. \/ A robust system ensures stability."
+    },
+    {
+        "Word":"Rooted in",
+        "Meaning":"\u09a6\u09c3\u09a2\u09bc\u09ad\u09be\u09ac\u09c7 \u09aa\u09cd\u09b0\u09a4\u09bf\u09b7\u09cd\u09a0\u09bf\u09a4",
+        "Example":"It is rooted in culture. \/ Traditions are rooted in history."
+    },
+    {
+        "Word":"Rudimentary",
+        "Meaning":"\u09aa\u09cd\u09b0\u09be\u09a5\u09ae\u09bf\u0995",
+        "Example":"His skills are rudimentary. \/ The system is rudimentary."
+    },
+    {
+        "Word":"Ruled out",
+        "Meaning":"\u09ac\u09be\u09a4\u09bf\u09b2 \u0995\u09b0\u09be",
+        "Example":"The option was ruled out. \/ Certain possibilities are ruled out."
+    },
+    {
+        "Word":"Run down",
+        "Meaning":"\u09a6\u09c1\u09b0\u09cd\u09ac\u09b2 \u09b9\u09af\u09bc\u09c7 \u09aa\u09a1\u09bc\u09be",
+        "Example":"He is run down. \/ The building is run down."
+    },
+    {
+        "Word":"Saturated",
+        "Meaning":"\u0986\u09b0\u09cd\u09a6\u09cd\u09b0\u09a4\u09be \u09a7\u09b0\u09c7 \u09b0\u09be\u0996\u09be",
+        "Example":"The soil is saturated. \/ The market is saturated."
+    },
+    {
+        "Word":"Scarce",
+        "Meaning":"\u09a6\u09c1\u09b0\u09cd\u09b2\u09ad",
+        "Example":"Water is scarce. \/ Resources are becoming scarce."
+    },
+    {
+        "Word":"Shrink",
+        "Meaning":"\u09b8\u0982\u0995\u09c1\u099a\u09bf\u09a4 \u09b9\u0993\u09af\u09bc\u09be",
+        "Example":"The cloth shrank. \/ The economy may shrink."
+    },
+    {
+        "Word":"Simultaneous",
+        "Meaning":"\u09af\u09c1\u0997\u09aa\u09ce \/ \u098f\u0995\u0987\u09b8\u09be\u09a5\u09c7",
+        "Example":"Events are simultaneous. \/ Multiple processes occur simultaneously."
+    },
+    {
+        "Word":"Skeptical",
+        "Meaning":"\u09b8\u09a8\u09cd\u09a6\u09c7\u09b9\u09aa\u09cd\u09b0\u09ac\u09a3",
+        "Example":"He is skeptical. \/ People are skeptical about claims."
+    },
+    {
+        "Word":"Sleek",
+        "Meaning":"\u09ae\u09b8\u09c3\u09a3",
+        "Example":"The car is sleek. \/ The design is sleek and modern."
+    },
+    {
+        "Word":"Soaring",
+        "Meaning":"\u0989\u09a1\u09cd\u09a1\u09c0\u09a8\/ \u09b8\u09be\u09a7\u09be\u09b0\u09a3\u09c7\u09b0 \u099a\u09c7\u09af\u09bc\u09c7 \u09ac\u09c3\u09a6\u09cd\u09a7\u09bf \u09aa\u09be\u0993\u09af\u09bc\u09be",
+        "Example":"Prices are soaring. \/ Costs are soaring rapidly."
+    },
+    {
+        "Word":"Solidified",
+        "Meaning":"\u0998\u09a8\u09c0\u09ad\u09c2\u09a4 \/ \u09a6\u09c3\u09a2\u09bc",
+        "Example":"The liquid solidified. \/ Plans solidified over time."
+    },
+    {
+        "Word":"Sparing",
+        "Meaning":"\u09ae\u09bf\u09a4\u09ac\u09cd\u09af\u09af\u09bc\u09c0",
+        "Example":"He is sparing. \/ Resources should be used sparingly."
+    },
+    {
+        "Word":"Specifications",
+        "Meaning":"\u09b8\u09ac\u09bf\u09b8\u09cd\u09a4\u09be\u09b0 \u09ac\u09bf\u09ac\u09b0\u09a3\u09c0",
+        "Example":"Check specifications. \/ Products meet specifications."
+    },
+    {
+        "Word":"Spectacular",
+        "Meaning":"\u09a6\u09b0\u09cd\u09b6\u09a8\u09c0\u09af\u09bc",
+        "Example":"The view is spectacular. \/ The results were spectacular."
+    },
+    {
+        "Word":"Split",
+        "Meaning":"\u09ac\u09bf\u09ad\u0995\u09cd\u09a4 \u0995\u09b0\u09be",
+        "Example":"They split tasks. \/ The group split into teams."
+    },
+    {
+        "Word":"Squeezing",
+        "Meaning":"\u09aa\u09c7\u09b7\u09a3 \/ \u099c\u09cb\u09b0\u09c7 \u099a\u09be\u09aa \u09a6\u09c7\u0993\u09af\u09bc\u09be",
+        "Example":"He is squeezing it. \/ Rising costs are squeezing budgets."
+    },
+    {
+        "Word":"Staggering",
+        "Meaning":"\u0986\u09b6\u09cd\u099a\u09b0\u09cd\u09af\u099c\u09a8\u0995",
+        "Example":"The amount is staggering. \/ The figures are staggering."
+    },
+    {
+        "Word":"Startling",
+        "Meaning":"\u099a\u09ae\u0995\u09aa\u09cd\u09b0\u09a6",
+        "Example":"The news is startling. \/ The results were startling."
+    },
+    {
+        "Word":"Steeper",
+        "Meaning":"\u0996\u09be\u09a1\u09bc\u09be",
+        "Example":"The hill is steeper. \/ Prices saw a steeper rise."
+    },
+    {
+        "Word":"Steer",
+        "Meaning":"\u09b9\u09be\u09b2 \u09a7\u09b0\u09be",
+        "Example":"He steered the car. \/ Leaders steer the nation."
+    },
+    {
+        "Word":"Stimulate",
+        "Meaning":"\u0989\u09a6\u09cd\u09a6\u09c0\u09aa\u09cd\u09a4 \u0995\u09b0\u09be",
+        "Example":"This stimulates growth. \/ Policies stimulate the economy."
+    },
+    {
+        "Word":"Stranded",
+        "Meaning":"\u0985\u09b8\u09b9\u09be\u09af\u09bc",
+        "Example":"He was stranded. \/ Tourists were stranded abroad."
+    },
+    {
+        "Word":"Stubborn",
+        "Meaning":"\u098f\u0995\u0997\u09c1\u0981\u09af\u09bc\u09c7 \/ \u099c\u09c7\u09a6\u09bf",
+        "Example":"He is stubborn. \/ Stubborn attitudes hinder progress."
+    },
+    {
+        "Word":"Stunned",
+        "Meaning":"\u09b9\u09a4\u09ad\u09ae\u09cd\u09ac",
+        "Example":"He was stunned. \/ The audience was stunned."
+    },
+    {
+        "Word":"Subsidies",
+        "Meaning":"\u09ad\u09b0\u09cd\u09a4\u09c1\u0995\u09bf\/ \u09b8\u09b0\u0995\u09be\u09b0\u09bf \u09b8\u09be\u09b9\u09be\u09af\u09cd\u09af",
+        "Example":"Farmers get subsidies. \/ Governments provide subsidies."
+    },
+    {
+        "Word":"Subsistence",
+        "Meaning":"\u0985\u09b8\u09cd\u09a4\u09bf\u09a4\u09cd\u09ac",
+        "Example":"They live in subsistence. \/ Many depend on subsistence farming."
+    },
+    {
+        "Word":"Substantial",
+        "Meaning":"\u09b8\u09be\u09b0\u0997\u09b0\u09cd\u09ad\/ \u09af\u09a5\u09c7\u09b7\u09cd\u099f",
+        "Example":"There is substantial growth. \/ Substantial changes are needed."
+    },
+    {
+        "Word":"Subtle",
+        "Meaning":"\u09b8\u09c2\u0995\u09cd\u09b7\u09cd\u09ae",
+        "Example":"The change is subtle. \/ There are subtle differences."
+    },
+    {
+        "Word":"Successive",
+        "Meaning":"\u09a7\u09be\u09b0\u09be\u09ac\u09be\u09b9\u09bf\u0995",
+        "Example":"There were successive wins. \/ Successive governments failed."
+    },
+    {
+        "Word":"Succumbing",
+        "Meaning":"\u09ac\u09b6\u09c0\u09ad\u09c2\u09a4 \u0995\u09b0\u09be",
+        "Example":"He is succumbing. \/ Many are succumbing to pressure."
+    },
+    {
+        "Word":"Supersede",
+        "Meaning":"\u09b0\u09b9\u09bf\u09a4 \u0995\u09b0\u09be\/ \u09b8\u09cd\u09a5\u09be\u09a8\u09a6\u0996\u09b2 \u0995\u09b0\u09be \/ \u099b\u09be\u09aa\u09bf\u09df\u09c7 \u09af\u09be\u0993\u09df\u09be",
+        "Example":"New law supersedes old. \/ Technology supersedes old methods."
+    },
+    {
+        "Word":"Supplementary",
+        "Meaning":"\u09b8\u09ae\u09cd\u09aa\u09c2\u09b0\u0995",
+        "Example":"It is supplementary. \/ Supplementary materials help learning."
+    },
+    {
+        "Word":"Supplemented",
+        "Meaning":"\u09b8\u09ae\u09cd\u09aa\u09c2\u09b0\u09a3 \u0995\u09b0\u09be",
+        "Example":"Diet is supplemented. \/ Income is supplemented by savings."
+    },
+    {
+        "Word":"Supposedly",
+        "Meaning":"\u0995\u09b2\u09cd\u09aa\u09a8\u09be\u09a8\u09c1\u09b8\u09be\u09b0\u09c7",
+        "Example":"He is supposedly rich. \/ The plan is supposedly effective."
+    },
+    {
+        "Word":"Surpassing",
+        "Meaning":"\u09b8\u09ac\u09be\u0987\u0995\u09c7 \u0985\u09a4\u09bf\u0995\u09cd\u09b0\u09ae\u0995\u09be\u09b0\u09c0\/ \u09b8\u09ac\u09be\u0987\u0995\u09c7 \u099b\u09be\u09dc\u09bf\u09df\u09c7 \u09af\u09be\u0993\u09df\u09be",
+        "Example":"He is surpassing others. \/ Growth is surpassing expectations."
+    },
+    {
+        "Word":"Swamped",
+        "Meaning":"\u09aa\u09cd\u09b2\u09be\u09ac\u09bf\u09a4 \u0995\u09b0\u09be",
+        "Example":"The area is swamped. \/ Offices are swamped with work."
+    },
+    {
+        "Word":"Tenuous",
+        "Meaning":"\u09aa\u09be\u09a4\u09b2\u09be \/ \u09b8\u09b0\u09c1",
+        "Example":"The link is tenuous. \/ The argument is tenuous."
+    },
+    {
+        "Word":"Thriving",
+        "Meaning":"\u0989\u09a8\u09cd\u09a8\u09a4\u09bf\u09b6\u09c0\u09b2",
+        "Example":"Business is thriving. \/ Cities are thriving economically."
+    },
+    {
+        "Word":"Thwarted",
+        "Meaning":"\u09ac\u09cd\u09af\u09b0\u09cd\u09a5 \u0995\u09b0\u09c7 \u09a6\u09c7\u0993\u09df\u09be",
+        "Example":"The plan was thwarted. \/ Efforts were thwarted."
+    },
+    {
+        "Word":"Tranquility",
+        "Meaning":"\u09aa\u09cd\u09b0\u09b6\u09be\u09a8\u09cd\u09a4\u09bf",
+        "Example":"The place has tranquility. \/ Nature offers tranquility."
+    },
+    {
+        "Word":"Transcend",
+        "Meaning":"\u0985\u09a4\u09bf\u0995\u09cd\u09b0\u09ae \u0995\u09b0\u09be",
+        "Example":"He transcended limits. \/ Art transcends boundaries."
+    },
+    {
+        "Word":"Transient",
+        "Meaning":"\u0985\u09b8\u09cd\u09a5\u09be\u09df\u09c0",
+        "Example":"Life is transient. \/ Trends are transient."
+    },
+    {
+        "Word":"Tremendous",
+        "Meaning":"\u0985\u09b8\u09be\u09a7\u09be\u09b0\u09a3",
+        "Example":"He made tremendous effort. \/ There is tremendous growth."
+    },
+    {
+        "Word":"Triumph",
+        "Meaning":"\u099c\u09df\u09b2\u09be\u09ad \u0995\u09b0\u09be",
+        "Example":"It was a triumph. \/ Success is a triumph."
+    },
+    {
+        "Word":"Triumphant",
+        "Meaning":"\u099c\u09df\u09af\u09c1\u0995\u09cd\u09a4",
+        "Example":"He is triumphant. \/ The team was triumphant."
+    },
+    {
+        "Word":"Troublesome",
+        "Meaning":"\u09ac\u09bf\u09b0\u0995\u09cd\u09a4\u09bf\u0995\u09b0",
+        "Example":"It is troublesome. \/ Issues are troublesome."
+    },
+    {
+        "Word":"Unblemished",
+        "Meaning":"\u09a8\u09bf\u09b7\u09cd\u0995\u09b2\u0999\u09cd\u0995 \/ \u0995\u09cb\u09a8\u09cb \u09a6\u09be\u0997 \u09a8\u09c7\u0987 \u098f\u09ae\u09a8",
+        "Example":"His record is unblemished. \/ The surface is unblemished."
+    },
+    {
+        "Word":"Uncanny",
+        "Meaning":"\u09ad\u09cc\u09a4\u09bf\u0995 \/ \u0985\u09b2\u09cc\u0995\u09bf\u0995",
+        "Example":"It feels uncanny. \/ The similarity is uncanny."
+    },
+    {
+        "Word":"Undercutting",
+        "Meaning":"\u09aa\u09cd\u09b0\u09a4\u09bf\u09af\u09cb\u0997\u09c0\u09a6\u09c7\u09b0 \u09a4\u09c1\u09b2\u09a8\u09be\u09df \u0995\u09ae \u09a6\u09be\u09ae\u09c7 \u09a6\u09c7\u0993\u09df\u09be",
+        "Example":"Prices are undercutting. \/ Companies are undercutting rivals."
+    },
+    {
+        "Word":"Undergoing",
+        "Meaning":"\u09b8\u09b9\u09cd\u09af \u0995\u09b0\u09be",
+        "Example":"He is undergoing treatment. \/ Changes are being undergone."
+    },
+    {
+        "Word":"Underlying",
+        "Meaning":"\u09a8\u09bf\u099a\u09c7 \u09a5\u09be\u0995\u09be",
+        "Example":"There is underlying issue. \/ Underlying causes must be addressed."
+    },
+    {
+        "Word":"Underpin",
+        "Meaning":"\u099c\u09cb\u09b0\u09be\u09b2\u09cb",
+        "Example":"Facts underpin theory. \/ Policies underpin growth."
+    },
+    {
+        "Word":"Unforeseen",
+        "Meaning":"\u0985\u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4",
+        "Example":"Problems were unforeseen. \/ Unforeseen events occur."
+    },
+    {
+        "Word":"Unobtrusive",
+        "Meaning":"\u09ac\u09bf\u099a\u0995\u09cd\u09b7\u09a3\/ \u09ac\u09be\u09a7\u09be\u09b9\u09c0\u09a8",
+        "Example":"He is unobtrusive. \/ Design is unobtrusive."
+    },
+    {
+        "Word":"Unprecedented",
+        "Meaning":"\u0985\u09ad\u09c2\u09a4\u09aa\u09c2\u09b0\u09cd\u09ac",
+        "Example":"It is unprecedented. \/ Growth is unprecedented."
+    },
+    {
+        "Word":"Unresolved",
+        "Meaning":"\u0985\u09ae\u09c0\u09ae\u09be\u0982\u09b8\u09bf\u09a4",
+        "Example":"Issue is unresolved. \/ Conflicts remain unresolved."
+    },
+    {
+        "Word":"Unrivalled",
+        "Meaning":"\u0985\u09a4\u09c1\u09b2\u09a8\u09c0\u09df",
+        "Example":"He is unrivalled. \/ Quality is unrivalled."
+    },
+    {
+        "Word":"Untangle",
+        "Meaning":"\u099c\u099f \u099b\u09be\u09dc\u09be\u09a8\u09cb",
+        "Example":"He untangled it. \/ Problems must be untangled."
+    },
+    {
+        "Word":"Unveiled",
+        "Meaning":"\u0989\u09a8\u09cd\u09ae\u09cb\u099a\u09a8 \u0995\u09b0\u09be",
+        "Example":"Plan was unveiled. \/ Government unveiled policy."
+    },
+    {
+        "Word":"Veracity",
+        "Meaning":"\u09b8\u09a4\u09cd\u09af\u09ac\u09be\u09a6\u09bf\u09a4\u09be",
+        "Example":"Check veracity. \/ Veracity of data matters."
+    },
+    {
+        "Word":"Verdant",
+        "Meaning":"\u09b8\u09ac\u09c1\u099c \u09aa\u09be\u09a4\u09be \u09ac\u09be \u0998\u09be\u09b8\u09c7\u09b0 \u09b8\u09ae\u09be\u09b0\u09cb\u09b9",
+        "Example":"The land is verdant. \/ Verdant fields are beautiful."
+    },
+    {
+        "Word":"Veteran",
+        "Meaning":"\u0985\u09ad\u09bf\u099c\u09cd\u099e",
+        "Example":"He is a veteran. \/ Veterans have experience."
+    },
+    {
+        "Word":"Viable",
+        "Meaning":"\u099f\u09c7\u0995\u09b8\u0987",
+        "Example":"The plan is viable. \/ A viable solution is needed."
+    },
+    {
+        "Word":"Vicinity",
+        "Meaning":"\u09b8\u09be\u09a8\u09cd\u09a8\u09bf\u09a7\u09cd\u09af",
+        "Example":"He lives nearby. \/ Facilities in the vicinity help people."
+    },
+    {
+        "Word":"Virtually",
+        "Meaning":"\u09ab\u09b2\u09a4 \/ \u0995\u09be\u09b0\u09cd\u09af\u09a4",
+        "Example":"It is virtually done. \/ The task is virtually complete."
+    },
+    {
+        "Word":"Vivid",
+        "Meaning":"\u09aa\u09cd\u09b0\u09be\u09a3\u09ac\u09a8\u09cd\u09a4",
+        "Example":"He has vivid memory. \/ The description is vivid."
+    },
+    {
+        "Word":"Volatility",
+        "Meaning":"\u09aa\u09cd\u09b0\u09be\u09a3\u099a\u099e\u09cd\u099a\u09b2\u09a4\u09be",
+        "Example":"Market shows volatility. \/ Economic volatility is risky."
+    },
+    {
+        "Word":"Voraciously",
+        "Meaning":"\u0985\u09a4\u09bf\u09ad\u09cb\u099c\u09c0",
+        "Example":"He eats voraciously. \/ Students read voraciously."
+    },
+    {
+        "Word":"Vowed",
+        "Meaning":"\u09aa\u09cd\u09b0\u09a4\u09bf\u099c\u09cd\u099e\u09be",
+        "Example":"He vowed to succeed. \/ Leaders vowed change."
+    },
+    {
+        "Word":"Vulgarisation",
+        "Meaning":"\u09b8\u09cd\u09a5\u09c1\u09b2\u0995\u09c3\u09a4",
+        "Example":"It caused vulgarisation. \/ Media leads to vulgarisation."
+    },
+    {
+        "Word":"Vulnerability",
+        "Meaning":"\u0986\u0995\u09cd\u09b0\u09ae\u09a3\u09c7\u09b0 \u09b6\u09bf\u0995\u09be\u09b0 \u09b9\u09ac\u09be\u09b0 \u09b8\u09ae\u09cd\u09ad\u09be\u09ac\u09a8\u09be",
+        "Example":"He showed vulnerability. \/ Systems have vulnerability."
+    },
+    {
+        "Word":"Waning",
+        "Meaning":"\u0995\u09cd\u09b7\u09c0\u09df\u09ae\u09be\u09a3",
+        "Example":"Interest is waning. \/ Support is waning."
+    },
+    {
+        "Word":"Wary admiration",
+        "Meaning":"\u09b8\u09be\u09ac\u09a7\u09be\u09a8\u09c0 \u09aa\u09cd\u09b0\u09b6\u0982\u09b8\u09be",
+        "Example":"He is wary. \/ People are wary of risks."
+    },
+    {
+        "Word":"Waxing",
+        "Meaning":"\u09ac\u09c3\u09a6\u09cd\u09a7\u09bf \u09aa\u09be\u0993\u09df\u09be",
+        "Example":"The moon is waxing. \/ Interest is waxing."
+    },
+    {
+        "Word":"Willingness",
+        "Meaning":"\u0987\u099a\u09cd\u099b\u09be \/ \u0986\u0997\u09cd\u09b0\u09b9",
+        "Example":"He showed willingness. \/ Willingness improves cooperation."
+    },
+    {
+        "Word":"Winkle out",
+        "Meaning":"\u0985\u09ac\u09b8\u09cd\u09a5\u09be\u09a8 \u09a5\u09c7\u0995\u09c7 \u0985\u09aa\u09b8\u09be\u09b0\u09bf\u09a4 \u0995\u09b0\u09be",
+        "Example":"He winkled out truth. \/ Investigators winkle out facts."
+    },
+    {
+        "Word":"Withstand",
+        "Meaning":"\u09aa\u09cd\u09b0\u09a4\u09bf\u09b0\u09cb\u09a7 \u0995\u09b0\u09be",
+        "Example":"He withstands pressure. \/ Buildings must withstand storms."
+    },
+    {
+        "Word":"Wreck",
+        "Meaning":"\u09a7\u09cd\u09ac\u0982\u09b8",
+        "Example":"The car is a wreck. \/ War leaves cities in wreck."
+    }
+]
